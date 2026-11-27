@@ -1,0 +1,378 @@
+{
+ "_note": "Paraphrases are deliberately NOT copies of vocabulary cues. expect = any of the listed KB terms.",
+ "positives": [
+  {
+   "text": "I have a sugar problem",
+   "expect": [
+    "Diabetes"
+   ]
+  },
+  {
+   "text": "my sugar levels are always high",
+   "expect": [
+    "Diabetes",
+    "Hyperglycemia"
+   ]
+  },
+  {
+   "text": "I take insulin every day",
+   "expect": [
+    "Diabetes"
+   ]
+  },
+  {
+   "text": "my blood sugar keeps crashing",
+   "expect": [
+    "Hypoglycemia"
+   ]
+  },
+  {
+   "text": "I can hardly hear anything",
+   "expect": [
+    "Deafness"
+   ]
+  },
+  {
+   "text": "my eyes look cloudy and I cannot see clearly",
+   "expect": [
+    "Cataracts"
+   ]
+  },
+  {
+   "text": "I keep losing my voice",
+   "expect": [
+    "Laryngitis"
+   ]
+  },
+  {
+   "text": "my thyroid is working too fast",
+   "expect": [
+    "Hyperthyroidism"
+   ]
+  },
+  {
+   "text": "my neck has a visible swelling",
+   "expect": [
+    "Goiter"
+   ]
+  },
+  {
+   "text": "I get tonsil infections every winter",
+   "expect": [
+    "Tonsillitis"
+   ]
+  },
+  {
+   "text": "I coughed up phlegm for weeks",
+   "expect": [
+    "Bronchitis"
+   ]
+  },
+  {
+   "text": "I was told I have a tumour",
+   "expect": [
+    "Tumors"
+   ]
+  },
+  {
+   "text": "my skin breaks out in a rash",
+   "expect": [
+    "Skin Problems",
+    "Skin",
+    "Eczema",
+    "Hives",
+    "Itching"
+   ]
+  },
+  {
+   "text": "I had a stroke last year",
+   "expect": [
+    "Stroke"
+   ]
+  },
+  {
+   "text": "my spine curves to one side",
+   "expect": [
+    "Scoliosis"
+   ]
+  },
+  {
+   "text": "my skin and eyes turned yellow",
+   "expect": [
+    "Jaundice"
+   ]
+  },
+  {
+   "text": "I have kidney stones",
+   "expect": [
+    "Kidney problems"
+   ]
+  },
+  {
+   "text": "my knees and joints are stiff and swollen",
+   "expect": [
+    "Joints",
+    "Arthritis",
+    "Knee problems"
+   ]
+  },
+  {
+   "text": "I have no interest in sex",
+   "expect": [
+    "Frigidity",
+    "Impotence"
+   ]
+  },
+  {
+   "text": "I cannot hold my urine",
+   "expect": [
+    "Incontinence"
+   ]
+  },
+  {
+   "text": "my child wets the bed at night",
+   "expect": [
+    "Bedwetting"
+   ]
+  },
+  {
+   "text": "I have cold sores that keep coming back",
+   "expect": [
+    "Herpes"
+   ]
+  },
+  {
+   "text": "I have a burning in my stomach after meals",
+   "expect": [
+    "Heartburn",
+    "Gastritis",
+    "Ulcers",
+    "Indigestion",
+    "Stomach problems"
+   ]
+  },
+  {
+   "text": "I have pain shooting from my back down my leg",
+   "expect": [
+    "Sciatica"
+   ]
+  },
+  {
+   "text": "I get dizzy spells",
+   "expect": [
+    "Dizziness"
+   ]
+  },
+  {
+   "text": "I cannot fall asleep at night",
+   "expect": [
+    "Insomnia"
+   ]
+  },
+  {
+   "text": "I retain a lot of water and my legs swell",
+   "expect": [
+    "Edema"
+   ]
+  },
+  {
+   "text": "my periods are irregular and painful",
+   "expect": [
+    "Menstrual problems"
+   ]
+  },
+  {
+   "text": "bulging veins on my legs",
+   "expect": [
+    "Varicose veins"
+   ]
+  },
+  {
+   "text": "I have chest pain and palpitations",
+   "expect": [
+    "Heart, general",
+    "Heart Problems (General)"
+   ]
+  },
+  {
+   "text": "I had a sexually transmitted infection",
+   "expect": [
+    "Venereal disease"
+   ]
+  },
+  {
+   "text": "a lump in my breast",
+   "expect": [
+    "Breasts"
+   ]
+  },
+  {
+   "text": "I was diagnosed with fibroids in my womb",
+   "expect": [
+    "Fibroids",
+    "Uterus"
+   ]
+  },
+  {
+   "text": "I cannot have a baby",
+   "expect": [
+    "Sterility"
+   ]
+  },
+  {
+   "text": "I am a terminal patient",
+   "expect": [
+    "Incurable diseases"
+   ]
+  },
+  {
+   "text": "my liver is damaged",
+   "expect": [
+    "Liver",
+    "Liver Problems"
+   ]
+  },
+  {
+   "text": "the gums bleed when I brush",
+   "expect": [
+    "Gum Problems"
+   ]
+  },
+  {
+   "text": "I wheeze and struggle to breathe",
+   "expect": [
+    "Asthma",
+    "Shortness of Breath",
+    "Breath, shortness"
+   ]
+  },
+  {
+   "text": "I get a runny nose and sneezing in spring",
+   "expect": [
+    "Hay fever"
+   ]
+  },
+  {
+   "text": "I have a slipped disc",
+   "expect": [
+    "Slipped disk"
+   ]
+  },
+  {
+   "text": "my muscles cramp up in my belly",
+   "expect": [
+    "Abdominal cramps"
+   ]
+  },
+  {
+   "text": "I always feel drained and have no strength",
+   "expect": [
+    "Fatigue",
+    "Chronic Fatigue"
+   ]
+  },
+  {
+   "text": "I have been hospitalised with a lung infection",
+   "expect": [
+    "Pneumonia",
+    "Lungs"
+   ]
+  },
+  {
+   "text": "I feel very alone and have nobody",
+   "expect": [
+    "Loneliness / Social Isolation",
+    "Feeling Isolated"
+   ]
+  },
+  {
+   "text": "I am constantly afraid something bad will happen",
+   "expect": [
+    "Fear",
+    "Anxiety"
+   ]
+  },
+  {
+   "text": "I cry over my mother who died",
+   "expect": [
+    "Grief"
+   ]
+  },
+  {
+   "text": "I am furious all the time",
+   "expect": [
+    "Anger"
+   ]
+  },
+  {
+   "text": "I feel ashamed of myself",
+   "expect": [
+    "Shame"
+   ]
+  },
+  {
+   "text": "I cannot stop thinking about the same thing",
+   "expect": [
+    "Obsessive Thinking",
+    "Overthinking"
+   ]
+  },
+  {
+   "text": "I never say what I really think",
+   "expect": [
+    "Silence / Not Speaking Up",
+    "Suppressed Expression",
+    "Issues Expressing Emotions"
+   ]
+  },
+  {
+   "text": "I drink too much alcohol",
+   "expect": [
+    "Alcoholism",
+    "Addiction"
+   ]
+  },
+  {
+   "text": "I get terrible one sided head pain with nausea",
+   "expect": [
+    "Migraines",
+    "Headaches"
+   ]
+  },
+  {
+   "text": "I weigh far too much",
+   "expect": [
+    "Obesity"
+   ]
+  },
+  {
+   "text": "I am constipated for days",
+   "expect": [
+    "Constipation"
+   ]
+  },
+  {
+   "text": "my stool is loose and watery",
+   "expect": [
+    "Diarrhea"
+   ]
+  },
+  {
+   "text": "I have a fever and chills",
+   "expect": [
+    "Fevers",
+    "Chills"
+   ]
+  }
+ ],
+ "negatives": [
+  "I feel okay today",
+  "I went for a walk in the park",
+  "the weather is nice",
+  "I work as a software engineer",
+  "I live with my parents and sister",
+  "I like to read books",
+  "my favourite colour is blue",
+  "we had dinner at a restaurant"
+ ]
+}

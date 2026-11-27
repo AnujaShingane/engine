@@ -1,0 +1,1197 @@
+{
+  "_status": "draft_requires_domain_review",
+  "_purpose": "Engine-owned settings for the adaptive chakra assessment (app/services/adaptive_assessment_service.py). Nothing here is a KB entry: every chakra link still comes from the validated KB association of an indicator. Terms below MUST be canonical KB indicator terms; the service drops any that are not in the KB. Numbers are engineering starting points, not clinical truth.",
+  "limits": {
+    "max_questions": 40,
+    "max_probes_per_chakra": 4,
+    "min_probes_to_reject": 2,
+    "max_consecutive_clarifications": 2,
+    "max_suspected_chakras": 4,
+    "max_questions_per_quadrant": 4,
+    "questions_per_pass": 3,
+    "deep_questions_per_pass": 3,
+    "intensity_questions_max": 8,
+    "kb_explore_per_quadrant": 2
+  },
+  "decision": {
+    "_note": "A chakra is CONFIRMED when the deterministic evidence score marks it imbalanced and at least one targeted question (or two independent evidence units) supports it. It is REJECTED when at least min_probes_to_reject targeted questions found no support and its evidence score is below the balanced band. Hypotheses never decide anything.",
+    "confirm_requires_positive_probes": 1,
+    "confirm_alternative_independent_units": 2,
+    "suspect_prior_threshold": 0.22,
+    "emerging_min_overall": 0.05,
+    "reopen_rejected_on_new_evidence": true
+  },
+  "hypothesis": {
+    "prior_cap": 0.85,
+    "baseline_prior": 0.08,
+    "llm_weight": 0.35,
+    "patient_words_weight": 0.45,
+    "primary_concern_priority": true,
+    "_primary_concern_priority_note": "POLICY, draft_requires_therapist_approval. Chakras reached through the patient's stated primary concern (config/condition_concepts.json primary=true) are ordered first among hypotheses. Order only; no score changes. Set false to disable."
+  },
+  "quadrant_leads": {
+    "Nature": "When you think about yourself as a person,",
+    "Family": "At home with your family,",
+    "Social Circle": "With friends and the people around you,",
+    "Personal Interests": "In your free time and hobbies,",
+    "Profession": "At work,",
+    "Lifestyle": "In your daily routine,",
+    "Diet": "Around meals and eating,",
+    "Physical Nature": "Physically,",
+    "Medical & Therapeutic Background": "In your health history,"
+  },
+  "assessment_quadrants": [
+    "Nature",
+    "Lifestyle",
+    "Profession",
+    "Family",
+    "Physical Nature",
+    "Diet",
+    "Social Circle",
+    "Medical & Therapeutic Background",
+    "Personal Interests"
+  ],
+  "domain_quadrants": {
+    "emotion": [
+      "Nature",
+      "Family",
+      "Social Circle"
+    ],
+    "behaviour": [
+      "Nature",
+      "Social Circle",
+      "Lifestyle"
+    ],
+    "symptom": [
+      "Physical Nature",
+      "Medical & Therapeutic Background"
+    ]
+  },
+  "terms": {
+    "Fear": {
+      "ask": "do you often feel fear or get scared about things",
+      "quadrants": [
+        "Nature",
+        "Family"
+      ]
+    },
+    "Anxiety": {
+      "ask": "do you often feel anxious or worried",
+      "quadrants": [
+        "Nature",
+        "Profession",
+        "Lifestyle"
+      ]
+    },
+    "Avoidance": {
+      "ask": "do you tend to avoid situations or people because they make you uneasy",
+      "quadrants": [
+        "Social Circle",
+        "Nature"
+      ]
+    },
+    "Guilt": {
+      "ask": "do you often feel guilt about things you did or did not do",
+      "quadrants": [
+        "Family",
+        "Nature"
+      ]
+    },
+    "Issues Expressing Emotions": {
+      "ask": "do you find it hard to express your emotions",
+      "quadrants": [
+        "Family",
+        "Nature"
+      ]
+    },
+    "Cannot Sustain Interest": {
+      "ask": "do you lose interest quickly in things you start, and cannot sustain interest for long",
+      "quadrants": [
+        "Personal Interests",
+        "Profession",
+        "Lifestyle"
+      ]
+    },
+    "Addiction": {
+      "ask": "is there any habit you feel addicted to, like screens, smoking, alcohol or something else",
+      "quadrants": [
+        "Lifestyle"
+      ]
+    },
+    "Apathy": {
+      "ask": "do you feel apathy, as if nothing really matters or interests you",
+      "quadrants": [
+        "Personal Interests",
+        "Nature"
+      ]
+    },
+    "Anger": {
+      "ask": "do you get angry or irritated easily",
+      "quadrants": [
+        "Family",
+        "Nature",
+        "Profession"
+      ]
+    },
+    "Shame": {
+      "ask": "do you often feel shame about yourself",
+      "quadrants": [
+        "Nature",
+        "Social Circle"
+      ]
+    },
+    "Loss of Control": {
+      "ask": "do you often feel a loss of control over what happens in your life",
+      "quadrants": [
+        "Profession",
+        "Nature",
+        "Family"
+      ]
+    },
+    "Not Confident / Low Self-Confidence": {
+      "ask": "do you often feel not confident in yourself",
+      "quadrants": [
+        "Profession",
+        "Social Circle",
+        "Nature"
+      ]
+    },
+    "Overworking": {
+      "ask": "do you find yourself overworking and pushing yourself even when tired",
+      "quadrants": [
+        "Profession",
+        "Lifestyle"
+      ]
+    },
+    "Passivity": {
+      "ask": "do you tend to stay passive and let others decide for you",
+      "quadrants": [
+        "Nature",
+        "Profession",
+        "Family"
+      ]
+    },
+    "Dejected / Pessimistic": {
+      "ask": "do you often feel dejected or pessimistic about the future",
+      "quadrants": [
+        "Nature"
+      ]
+    },
+    "Dissatisfaction / Unfulfilled Potential": {
+      "ask": "do you feel dissatisfaction, as if you are not reaching your potential",
+      "quadrants": [
+        "Profession",
+        "Personal Interests"
+      ]
+    },
+    "Grief": {
+      "ask": "are you carrying grief over a loss, a person or something important to you",
+      "quadrants": [
+        "Family",
+        "Nature"
+      ]
+    },
+    "Loneliness / Social Isolation": {
+      "ask": "do you often feel lonely, even when people are around",
+      "quadrants": [
+        "Social Circle",
+        "Family"
+      ]
+    },
+    "Emotional Withdrawal": {
+      "ask": "do you tend to withdraw emotionally and keep people at a distance",
+      "quadrants": [
+        "Family",
+        "Social Circle"
+      ]
+    },
+    "People Pleasing": {
+      "ask": "do you find yourself people pleasing, saying yes to others even when it costs you",
+      "quadrants": [
+        "Family",
+        "Social Circle",
+        "Profession"
+      ]
+    },
+    "Jealousy": {
+      "ask": "do you notice feelings of jealousy towards people close to you",
+      "quadrants": [
+        "Social Circle",
+        "Family"
+      ]
+    },
+    "Feeling Isolated": {
+      "ask": "do you feel isolated from the people around you",
+      "quadrants": [
+        "Social Circle",
+        "Family"
+      ]
+    },
+    "Suppressed Expression": {
+      "ask": "do you hold back and suppress what you want to say",
+      "quadrants": [
+        "Family",
+        "Profession",
+        "Social Circle"
+      ]
+    },
+    "Silence / Not Speaking Up": {
+      "ask": "do you stay silent instead of speaking up for yourself",
+      "quadrants": [
+        "Profession",
+        "Family",
+        "Social Circle"
+      ]
+    },
+    "Feeling Unheard / Not Understood": {
+      "ask": "do you often feel unheard or not understood by people close to you",
+      "quadrants": [
+        "Family",
+        "Social Circle"
+      ]
+    },
+    "Feeling Misunderstood": {
+      "ask": "do you often feel misunderstood by others",
+      "quadrants": [
+        "Social Circle",
+        "Family"
+      ]
+    },
+    "Secretive / Withholding Information": {
+      "ask": "do you tend to keep things secret or withhold information from people close to you",
+      "quadrants": [
+        "Family",
+        "Social Circle"
+      ]
+    },
+    "Overthinking": {
+      "ask": "do you find yourself overthinking things again and again",
+      "quadrants": [
+        "Nature",
+        "Lifestyle"
+      ]
+    },
+    "Confusion": {
+      "ask": "do you often feel confusion when you have to make decisions",
+      "quadrants": [
+        "Nature",
+        "Profession"
+      ]
+    },
+    "Obsessive Thinking": {
+      "ask": "do you get stuck in obsessive thinking about the same thought",
+      "quadrants": [
+        "Nature"
+      ]
+    },
+    "Attention Deficit / Lack of Focus": {
+      "ask": "do you struggle with a lack of focus when you try to concentrate",
+      "quadrants": [
+        "Profession",
+        "Lifestyle"
+      ]
+    },
+    "Meaninglessness": {
+      "ask": "do you sometimes feel a sense of meaninglessness, as if life has lost its purpose",
+      "quadrants": [
+        "Personal Interests",
+        "Nature"
+      ]
+    },
+    "Dissociation": {
+      "ask": "do you ever feel dissociation, as if you are disconnected from yourself or your surroundings",
+      "quadrants": [
+        "Nature",
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Insomnia": {
+      "ask": "do you have trouble sleeping or insomnia",
+      "quadrants": [
+        "Lifestyle"
+      ]
+    },
+    "Fatigue": {
+      "ask": "do you feel fatigue or tiredness during the day",
+      "quadrants": [
+        "Lifestyle",
+        "Physical Nature"
+      ]
+    },
+    "Chronic Fatigue": {
+      "ask": "have you had chronic fatigue that does not go away with rest",
+      "quadrants": [
+        "Physical Nature",
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Headaches": {
+      "ask": "do you get headaches often",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Migraines": {
+      "ask": "do you suffer from migraines",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Physical Nature"
+      ]
+    },
+    "Dizziness": {
+      "ask": "do you experience dizziness or feel light-headed",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Eyes": {
+      "ask": "do you have problems with your eyes, like strain or blurred vision",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Sinuses": {
+      "ask": "do you have trouble with your sinuses",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Constipation": {
+      "ask": "do you often have constipation",
+      "quadrants": [
+        "Diet",
+        "Physical Nature"
+      ]
+    },
+    "Diarrhea": {
+      "ask": "do you often get diarrhea or loose motions",
+      "quadrants": [
+        "Diet",
+        "Physical Nature"
+      ]
+    },
+    "Indigestion": {
+      "ask": "do you often get indigestion after meals",
+      "quadrants": [
+        "Diet"
+      ]
+    },
+    "Gastritis": {
+      "ask": "have you had gastritis or a burning stomach",
+      "quadrants": [
+        "Diet",
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Gas pains": {
+      "ask": "do you get gas pains or bloating",
+      "quadrants": [
+        "Diet"
+      ]
+    },
+    "Heartburn": {
+      "ask": "do you get heartburn or acidity",
+      "quadrants": [
+        "Diet"
+      ]
+    },
+    "Nausea": {
+      "ask": "do you feel nausea often",
+      "quadrants": [
+        "Diet",
+        "Physical Nature"
+      ]
+    },
+    "Ulcers": {
+      "ask": "have you ever had ulcers in your stomach",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Diet"
+      ]
+    },
+    "Obesity": {
+      "ask": "has your doctor ever mentioned obesity or weight concerns",
+      "quadrants": [
+        "Physical Nature",
+        "Diet"
+      ]
+    },
+    "Diabetes": {
+      "ask": "have you been told you have diabetes or high sugar",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Blood Pressure, High": {
+      "ask": "do you have high blood pressure",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Heart Problems (General)": {
+      "ask": "have you had any heart problems",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Asthma": {
+      "ask": "do you have asthma or wheezing",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Physical Nature"
+      ]
+    },
+    "Shortness of Breath": {
+      "ask": "do you get shortness of breath",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Throat Problems": {
+      "ask": "do you often have throat problems, like soreness or a tight throat",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Thyroid Problems": {
+      "ask": "have you been told you have thyroid problems",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Neck Problems": {
+      "ask": "do you have neck problems, like stiffness or pain in your neck",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Jaw Problems": {
+      "ask": "do you have jaw problems, like clenching or pain in the jaw",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Bone problems": {
+      "ask": "have you had bone problems, like weak bones or fractures",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Physical Nature"
+      ]
+    },
+    "Joints": {
+      "ask": "do your joints ache or feel stiff",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Arthritis": {
+      "ask": "have you been told you have arthritis",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Knee problems": {
+      "ask": "do you have knee problems or knee pain",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Legs": {
+      "ask": "do your legs often feel weak, heavy or painful",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Sciatica": {
+      "ask": "do you get sciatica or pain running down from your lower back into your leg",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Feet": {
+      "ask": "do you have problems with your feet",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Hip problems": {
+      "ask": "do you have hip problems or pain in your hips",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Bladder problems": {
+      "ask": "do you have bladder problems, like needing to pass urine very often",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Physical Nature"
+      ]
+    },
+    "Kidney problems": {
+      "ask": "have you had kidney problems",
+      "quadrants": [
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Bedwetting": {
+      "ask": "does bedwetting happen at night",
+      "quadrants": [
+        "Lifestyle",
+        "Physical Nature"
+      ]
+    },
+    "Menstrual problems": {
+      "ask": "do you have menstrual problems, like painful or irregular periods",
+      "quadrants": [
+        "Physical Nature",
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Menopause problems": {
+      "ask": "are you going through menopause problems, like hot flashes or night sweats",
+      "quadrants": [
+        "Physical Nature",
+        "Medical & Therapeutic Background"
+      ]
+    },
+    "Allergies (food)": {
+      "ask": "do you have allergies to any food",
+      "quadrants": [
+        "Diet"
+      ]
+    },
+    "Skin Problems": {
+      "ask": "do you have skin problems, like rashes or eczema",
+      "quadrants": [
+        "Physical Nature"
+      ]
+    },
+    "Stomach problems": {
+      "ask": "do you often have stomach problems",
+      "quadrants": [
+        "Diet",
+        "Physical Nature"
+      ]
+    },
+    "Uterus": {
+      "ask": "have you been told you have fibroids or another problem with your uterus",
+      "quadrants": [
+        "Medical & Therapeutic Background",
+        "Physical Nature"
+      ]
+    }
+  },
+  "chakra_probe_banks": {
+    "_note": "Order of KB indicators used to confirm or rule out a chakra when the demographic analysis did not already name better ones. Single-chakra (unambiguous) indicators come first so a Yes points to one chakra.",
+    "Root Chakra": [
+      "Fear",
+      "Avoidance",
+      "Constipation",
+      "Bone problems",
+      "Legs",
+      "Sciatica",
+      "Feet",
+      "Knee problems",
+      "Diarrhea",
+      "Anxiety"
+    ],
+    "Sacral Chakra": [
+      "Guilt",
+      "Addiction",
+      "Issues Expressing Emotions",
+      "Cannot Sustain Interest",
+      "Apathy",
+      "Bladder problems",
+      "Hip problems",
+      "Menstrual problems",
+      "Kidney problems",
+      "Bedwetting"
+    ],
+    "Solar Plexus Chakra": [
+      "Anger",
+      "Shame",
+      "Loss of Control",
+      "Overworking",
+      "Passivity",
+      "Not Confident / Low Self-Confidence",
+      "Indigestion",
+      "Fatigue",
+      "Diabetes",
+      "Blood Pressure, High"
+    ],
+    "Heart Chakra": [
+      "Grief",
+      "Emotional Withdrawal",
+      "People Pleasing",
+      "Loneliness / Social Isolation",
+      "Jealousy",
+      "Shortness of Breath",
+      "Asthma",
+      "Heart Problems (General)"
+    ],
+    "Throat Chakra": [
+      "Suppressed Expression",
+      "Silence / Not Speaking Up",
+      "Feeling Unheard / Not Understood",
+      "Feeling Misunderstood",
+      "Secretive / Withholding Information",
+      "Throat Problems",
+      "Neck Problems",
+      "Thyroid Problems",
+      "Jaw Problems"
+    ],
+    "Third Eye Chakra": [
+      "Overthinking",
+      "Confusion",
+      "Obsessive Thinking",
+      "Attention Deficit / Lack of Focus",
+      "Headaches",
+      "Migraines",
+      "Eyes",
+      "Sinuses"
+    ],
+    "Crown Chakra": [
+      "Meaninglessness",
+      "Dissociation",
+      "Dizziness",
+      "Migraines",
+      "Headaches"
+    ]
+  },
+  "healthy_opposites": {
+    "_note": "Words that mean the OPPOSITE of the keyword in a reply ('I generally feel energetic' to a tiredness question = No). Used only when the local model is unavailable.",
+    "Fatigue": [
+      "energetic",
+      "energised",
+      "energized",
+      "full of energy",
+      "fresh",
+      "active",
+      "not tired",
+      "not usually tired",
+      "rarely tired"
+    ],
+    "Chronic Fatigue": [
+      "energetic",
+      "full of energy",
+      "fresh"
+    ],
+    "Insomnia": [
+      "sleep well",
+      "sleep fine",
+      "sleep properly",
+      "sleep like a baby",
+      "sound sleep",
+      "good sleep",
+      "fall asleep easily",
+      "sleep peacefully",
+      "generally sleep well",
+      "sleep well once",
+      "sleep soundly",
+      "no trouble sleeping",
+      "no problem sleeping",
+      "fall asleep fairly easily",
+      "fall asleep quickly",
+      "no trouble falling asleep",
+      "sleep is fair",
+      "sleep is okay",
+      "sleep is ok",
+      "sleep is fine",
+      "sleep is good",
+      "sleep is decent",
+      "sleep fairly well",
+      "sleep okay",
+      "sleep well enough"
+    ],
+    "Anxiety": [
+      "calm",
+      "relaxed",
+      "at peace",
+      "not worried",
+      "carefree"
+    ],
+    "Fear": [
+      "fearless",
+      "confident",
+      "not scared",
+      "brave"
+    ],
+    "Anger": [
+      "calm",
+      "patient",
+      "never angry",
+      "rarely angry",
+      "cool headed"
+    ],
+    "Overthinking": [
+      "carefree",
+      "let things go",
+      "don't think much",
+      "do not think much"
+    ],
+    "Loneliness / Social Isolation": [
+      "many friends",
+      "lots of friends",
+      "close friends",
+      "never lonely",
+      "good company",
+      "have friends",
+      "spend time with them",
+      "spending time with friends"
+    ],
+    "Not Confident / Low Self-Confidence": [
+      "confident",
+      "self-assured",
+      "believe in myself"
+    ],
+    "Suppressed Expression": [
+      "speak my mind",
+      "express myself",
+      "share everything",
+      "open about"
+    ],
+    "Silence / Not Speaking Up": [
+      "speak up",
+      "speak my mind",
+      "say what i think"
+    ],
+    "Feeling Unheard / Not Understood": [
+      "they listen",
+      "understood",
+      "listen to me"
+    ],
+    "Guilt": [
+      "no regrets",
+      "don't regret",
+      "do not regret"
+    ],
+    "Attention Deficit / Lack of Focus": [
+      "focused",
+      "concentrate well",
+      "good focus",
+      "good concentration"
+    ],
+    "Apathy": [
+      "enthusiastic",
+      "motivated",
+      "interested",
+      "excited"
+    ],
+    "Dejected / Pessimistic": [
+      "optimistic",
+      "hopeful",
+      "positive"
+    ],
+    "Meaninglessness": [
+      "purpose",
+      "meaningful",
+      "fulfilled"
+    ],
+    "Headaches": [
+      "no headache",
+      "never get headaches"
+    ],
+    "Feeling Isolated": [
+      "have friends",
+      "many friends",
+      "spend time with them",
+      "spending time with friends",
+      "not isolated"
+    ],
+    "Indigestion": [
+      "digestion is fine",
+      "digestion is good",
+      "no digestion problems"
+    ]
+  },
+  "not_a_symptom": {
+    "_note": "Everyday causes that are NOT the indicator. When the patient's sentence names one of 'when' and nothing in the reply names any 'unless' phrase, the model's mapping to that indicator is dropped. Update 7: 'skip meals because I am busy' is not Anorexia (unless weight / restriction wording); 'cold hands' is Chills, not the KB body-part entry 'Hands'.",
+    "insomnia": {
+      "when": [
+        "stay up late",
+        "staying up late",
+        "stayed up late",
+        "up late playing",
+        "up late gaming",
+        "keep playing",
+        "late night gaming",
+        "playing games late",
+        "watching videos late",
+        "on my phone late",
+        "sleep schedule",
+        "sleep for 10",
+        "sleep for 12",
+        "sleep for long hours",
+        "sleep for hours",
+        "sleeping for long",
+        "sleeping for hours",
+        "sleep too much",
+        "sleep a lot",
+        "oversleep",
+        "10-12 hours",
+        "10–12 hours",
+        "12 hours",
+        "fall asleep easily",
+        "fall asleep fairly easily",
+        "struggle to get out of bed"
+      ],
+      "unless": [
+        "can't sleep",
+        "cannot sleep",
+        "can't fall asleep",
+        "trouble sleeping",
+        "difficulty sleeping",
+        "hard to fall asleep",
+        "lie awake",
+        "lying awake",
+        "wake up at night",
+        "wake up in the night",
+        "unable to sleep",
+        "insomnia",
+        "restless at night",
+        "keep me awake",
+        "keeps me awake",
+        "kept me awake",
+        "stay awake at night",
+        "awake at night"
+      ]
+    },
+    "fatigue": {
+      "when": [
+        "after football",
+        "after playing",
+        "after practice",
+        "after the gym",
+        "after exercise",
+        "after a long day",
+        "after sports"
+      ],
+      "unless": [
+        "all the time",
+        "every day",
+        "most days",
+        "always tired",
+        "exhausted",
+        "no energy",
+        "drained"
+      ]
+    },
+    "chronic fatigue": {
+      "when": [
+        "after football",
+        "after playing",
+        "after practice",
+        "after exercise",
+        "after sports"
+      ],
+      "unless": [
+        "all the time",
+        "every day",
+        "most days",
+        "always tired",
+        "exhausted",
+        "no energy",
+        "drained"
+      ]
+    },
+    "anorexia": {
+      "when": [
+        "skip meals",
+        "skipped meals",
+        "skipping meals",
+        "miss meals",
+        "missed meals",
+        "missing meals",
+        "eat late",
+        "eating late",
+        "don't eat on time",
+        "do not eat on time",
+        "not eating on time",
+        "no time to eat",
+        "forget to eat",
+        "busy",
+        "rehearsal",
+        "rehearsals",
+        "practice"
+      ],
+      "unless": [
+        "lose weight",
+        "losing weight",
+        "afraid of gaining",
+        "gain weight",
+        "gaining weight",
+        "starving myself",
+        "starve myself",
+        "restrict",
+        "refuse to eat",
+        "not eating at all",
+        "body image",
+        "feel fat",
+        "too fat",
+        "calories",
+        "purge",
+        "vomit after",
+        "anorexia",
+        "eating disorder"
+      ]
+    },
+    "hands": {
+      "when": [
+        "cold hands",
+        "cold hand",
+        "hands are cold",
+        "hands are often cold",
+        "hands feel cold",
+        "hands get cold",
+        "hands are usually cold",
+        "hands and feet are cold",
+        "cold hands and feet",
+        "hands often feel cold"
+      ],
+      "unless": [
+        "hand pain",
+        "hands hurt",
+        "sore hands",
+        "numb hands",
+        "numbness",
+        "stiff hands",
+        "swollen hands",
+        "tremor",
+        "shaking hands",
+        "cannot use my hands",
+        "can't use my hands"
+      ]
+    }
+  },
+  "confirmation_rule": {
+    "_note": "An imbalance needs a pattern, not one answer. A: >= min_independent independent findings, one firm, one specific to the chakra (KB links it to <= specific_max_chakras chakras), one stated Moderate/Severe. B: one firm, specific, Strong finding stated Severe. Otherwise Balanced with minor signs.",
+    "enabled": true,
+    "min_independent": 2,
+    "specific_max_chakras": 2,
+    "pattern_needs_intensity": [
+      "Moderate",
+      "Severe"
+    ],
+    "single_sign_intensity": [
+      "Severe"
+    ],
+    "single_sign_strength": [
+      "Strong"
+    ],
+    "firm_reliability": 1.0
+  },
+  "evidence_policy": {
+    "_note": "Adaptive sessions score only what the patient confirmed. Keyword / partial matches (provisional) and ambiguous findings (before their clarification) score 0 until confirmed; severity is never taken from the baseline ratings (the therapist is asked instead). One patient statement mapped to several indicators of the same chakra counts once (the strongest). A finding that belongs to ONE chakra but whose KB direction is open ('Either') counts for that chakra's presence.",
+    "provisional_weight": 0.0,
+    "unresolved_weight": 0.0,
+    "intensity_from_baseline": false,
+    "one_statement_one_finding": true,
+    "single_chakra_unresolved_full": true
+  },
+  "context_areas": {
+    "_note": "Life areas the form, the therapist's note or the patient's answers already point to. Each must be explored (its context question + at least min_questions answers) before the AI suggests a quick check or ending the session. 'topics' maps a cue to the words used in the question.",
+    "min_questions": 2,
+    "areas": {
+      "Family": {
+        "cues": [
+          "family conflict",
+          "conflicts at home",
+          "family relationships",
+          "fights at home",
+          "arguments at home",
+          "my parents",
+          "my mother",
+          "my father",
+          "my husband",
+          "my wife",
+          "in-laws",
+          "divorce",
+          "separated",
+          "siblings",
+          "my brother",
+          "my sister",
+          "family"
+        ],
+        "question": "How are things at home with your family at the moment? When there is tension or conflict, what usually happens and how does it affect you?"
+      },
+      "Medical & Therapeutic Background": {
+        "cues": [
+          "medication",
+          "medicine",
+          "prescribed",
+          "therapy",
+          "therapist",
+          "counselling",
+          "counseling",
+          "psychiatrist",
+          "diagnosed",
+          "treatment",
+          "antidepressant",
+          "tablets"
+        ],
+        "question": "Tell me about the treatment you are receiving now. What is it for, how long has it been going on, and how do you feel it is helping?"
+      },
+      "Social Circle": {
+        "cues": [
+          "bullying",
+          "bullied",
+          "teased",
+          "comments about my weight",
+          "friends",
+          "lonely",
+          "isolated",
+          "peers",
+          "colleagues"
+        ],
+        "question": "How have things been with friends and the people around you? Have hurtful experiences, such as comments or bullying, stayed with you?"
+      },
+      "Physical Nature": {
+        "cues": [
+          "body image",
+          "my weight",
+          "my body",
+          "pain",
+          "illness",
+          "low energy",
+          "constipation",
+          "headache"
+        ],
+        "question": "How do you feel about your body and your physical health these days, and how does that affect your day?"
+      },
+      "Profession": {
+        "cues": [
+          "studies",
+          "exams",
+          "college",
+          "school",
+          "work",
+          "job",
+          "office",
+          "deadlines",
+          "career"
+        ],
+        "question": "How are your studies or work going at the moment, and what feels hardest about them?"
+      },
+      "Lifestyle": {
+        "cues": [
+          "routine",
+          "sleep",
+          "oversleep",
+          "gaming",
+          "screen",
+          "phone",
+          "procrastinat"
+        ],
+        "question": "What does an ordinary day look like for you right now, from waking up to going to bed?"
+      },
+      "Diet": {
+        "cues": [
+          "eating",
+          "appetite",
+          "diet",
+          "meals",
+          "food"
+        ],
+        "question": "How are your eating habits and appetite at the moment?"
+      },
+      "Personal Interests": {
+        "cues": [
+          "hobbies",
+          "music",
+          "dancing",
+          "writing",
+          "reading",
+          "painting",
+          "sports",
+          "meditation"
+        ],
+        "question": "What do you enjoy doing in your free time, and how much time do you get for it these days?"
+      }
+    },
+    "max_areas": 5
+  },
+  "symptom_backstop": {
+    "_note": "Physical complaints the patient names in plain words. Recorded as PROVISIONAL (score 0) and confirmed by one direct question. Negated mentions are skipped.",
+    "Shortness of Breath": [
+      "breathlessness",
+      "breathless",
+      "short of breath",
+      "out of breath",
+      "shortness of breath"
+    ],
+    "Bone problems": [
+      "bone weakness",
+      "weak bones",
+      "brittle bones",
+      "osteoporosis",
+      "bone pain",
+      "bone density"
+    ],
+    "Uterus": [
+      "fibroid",
+      "fibroids",
+      "uterine",
+      "uterus"
+    ],
+    "Menstrual problems": [
+      "irregular periods",
+      "painful periods",
+      "heavy periods",
+      "period problems",
+      "menstrual problems",
+      "periods have become irregular"
+    ],
+    "Fatigue": [
+      "fatigue",
+      "fatigued",
+      "exhausted",
+      "exhaustion",
+      "worn out"
+    ],
+    "Constipation": [
+      "constipation",
+      "constipated"
+    ],
+    "Headaches": [
+      "headache",
+      "headaches"
+    ],
+    "Joints": [
+      "joint pain",
+      "joints hurt",
+      "aching joints"
+    ],
+    "Grief": [
+      "grief",
+      "grieving",
+      "sense of loss",
+      "miss him",
+      "miss her"
+    ],
+    "Loneliness / Social Isolation": [
+      "lonely",
+      "loneliness"
+    ]
+  },
+  "named_complaint_aliases": {
+    "_note": "Form / therapist-note words for which the KB keyword differs. A KB term without a chakra (e.g. 'Menopause problems' = varies) is asked through the scoreable KB term it shows up as.",
+    "menopause": "Menstrual problems",
+    "menopausal": "Menstrual problems",
+    "perimenopause": "Menstrual problems",
+    "fibroid": "Uterus",
+    "fibroids": "Uterus",
+    "bone weakness": "Bone problems",
+    "weak bones": "Bone problems",
+    "breathlessness": "Shortness of Breath",
+    "breathless": "Shortness of Breath",
+    "grief": "Grief",
+    "loss of her husband": "Grief",
+    "husband's death": "Grief",
+    "husband's loss": "Grief",
+    "wife's death": "Grief",
+    "overthink": "Overthinking",
+    "avoid difficult conversations": "Avoidance",
+    "emotionally drained": "Fatigue",
+    "exhaustion": "Fatigue"
+  }
+}

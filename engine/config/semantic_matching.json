@@ -1,0 +1,11 @@
+{
+  "_note": "Semantic matching of patient wording to KB indicators (app/engine/semantic_matcher.py). A hit is a HYPOTHESIS lead for the demographic analyzer only: it adds no indicator, no chakra mapping, no evidence. 'default' is the profile for the project's BGE-M3 and is UNCALIBRATED on a live model: run scripts/calibrate_semantic_matching.py and set min_similarity from its output. 'spacy_standin' exists only for offline tests.",
+  "enabled": true,
+  "weight": 0.7,
+  "top_k": 3,
+  "margin": 0.03,
+  "profiles": {
+    "default": {"min_similarity": 0.55, "margin": 0.03},
+    "spacy_standin": {"min_similarity": 0.70, "margin": 0.03}
+  }
+}

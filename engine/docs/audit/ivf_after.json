@@ -1,0 +1,240 @@
+{
+ "A": {
+  "text": "I cannot conceive, infertility, very stressed",
+  "leads": [
+   {
+    "term": "Sterility",
+    "matched": "infertility"
+   }
+  ],
+  "ranked": [
+   [
+    "Sacral Chakra",
+    0.401
+   ],
+   [
+    "Root Chakra",
+    0.08
+   ],
+   [
+    "Solar Plexus Chakra",
+    0.08
+   ],
+   [
+    "Heart Chakra",
+    0.08
+   ],
+   [
+    "Throat Chakra",
+    0.08
+   ],
+   [
+    "Third Eye Chakra",
+    0.08
+   ],
+   [
+    "Crown Chakra",
+    0.08
+   ]
+  ],
+  "rules_fired": [],
+  "suspected": [
+   [
+    "Sacral Chakra",
+    0.401,
+    [
+     "Sterility"
+    ]
+   ]
+  ]
+ },
+ "B": {
+  "text": "I am going through IVF and feel anxious and tired",
+  "leads": [
+   {
+    "term": "Anxiety",
+    "matched": "anxious"
+   },
+   {
+    "term": "Chronic Fatigue",
+    "matched": "tired"
+   },
+   {
+    "term": "Fatigue",
+    "matched": "tired"
+   },
+   {
+    "term": "Sterility",
+    "matched": "ivf",
+    "condition_concept": "fertility_treatment",
+    "weight": 0.45
+   },
+   {
+    "term": "Fear",
+    "matched": null,
+    "factor": "worry_and_fear",
+    "why": "worry / fear reported",
+    "weight": 0.25
+   },
+   {
+    "term": "Overthinking",
+    "matched": null,
+    "factor": "worry_and_fear",
+    "why": "worry / fear reported",
+    "weight": 0.25
+   }
+  ],
+  "ranked": [
+   [
+    "Sacral Chakra",
+    0.401
+   ],
+   [
+    "Solar Plexus Chakra",
+    0.447
+   ],
+   [
+    "Third Eye Chakra",
+    0.28
+   ],
+   [
+    "Root Chakra",
+    0.231
+   ],
+   [
+    "Throat Chakra",
+    0.205
+   ],
+   [
+    "Heart Chakra",
+    0.08
+   ],
+   [
+    "Crown Chakra",
+    0.08
+   ]
+  ],
+  "rules_fired": [],
+  "suspected": [
+   [
+    "Sacral Chakra",
+    0.401,
+    [
+     "Sterility"
+    ]
+   ],
+   [
+    "Solar Plexus Chakra",
+    0.447,
+    [
+     "Chronic Fatigue",
+     "Fatigue",
+     "Anxiety"
+    ]
+   ],
+   [
+    "Third Eye Chakra",
+    0.28,
+    [
+     "Overthinking"
+    ]
+   ],
+   [
+    "Root Chakra",
+    0.231,
+    [
+     "Anxiety",
+     "Fear"
+    ]
+   ]
+  ]
+ },
+ "C": {
+  "text": "I feel anxious and tired",
+  "leads": [
+   {
+    "term": "Anxiety",
+    "matched": "anxious"
+   },
+   {
+    "term": "Chronic Fatigue",
+    "matched": "tired"
+   },
+   {
+    "term": "Fatigue",
+    "matched": "tired"
+   },
+   {
+    "term": "Fear",
+    "matched": null,
+    "factor": "worry_and_fear",
+    "why": "worry / fear reported",
+    "weight": 0.25
+   },
+   {
+    "term": "Overthinking",
+    "matched": null,
+    "factor": "worry_and_fear",
+    "why": "worry / fear reported",
+    "weight": 0.25
+   }
+  ],
+  "ranked": [
+   [
+    "Solar Plexus Chakra",
+    0.447
+   ],
+   [
+    "Third Eye Chakra",
+    0.28
+   ],
+   [
+    "Root Chakra",
+    0.231
+   ],
+   [
+    "Throat Chakra",
+    0.205
+   ],
+   [
+    "Sacral Chakra",
+    0.08
+   ],
+   [
+    "Heart Chakra",
+    0.08
+   ],
+   [
+    "Crown Chakra",
+    0.08
+   ]
+  ],
+  "rules_fired": [],
+  "suspected": [
+   [
+    "Solar Plexus Chakra",
+    0.447,
+    [
+     "Chronic Fatigue",
+     "Fatigue",
+     "Anxiety"
+    ]
+   ],
+   [
+    "Third Eye Chakra",
+    0.28,
+    [
+     "Overthinking"
+    ]
+   ],
+   [
+    "Root Chakra",
+    0.231,
+    [
+     "Anxiety",
+     "Fear"
+    ]
+   ]
+  ]
+ }
+}

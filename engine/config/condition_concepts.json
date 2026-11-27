@@ -1,0 +1,42 @@
+{
+  "_status": "draft_requires_therapist_approval",
+  "_purpose": "Condition-context layer. Patient wording that names a medical or life CONDITION (IVF, fertility treatment) which is related to, but not the same thing as, a canonical KB indicator. Every chakra link still comes from the KB association of the listed indicator (Sterility = SYM-117, Judith 'Chart of Common Physical Ailments': Sacral, Deficient, 'Fear in reproductive system'). This file adds no indicator and no chakra mapping.",
+  "_rules": [
+    "A condition cue may propose its indicator as a working HYPOTHESIS lead (demographic analyzer). It never enters the evidence score.",
+    "In the live pipeline a condition cue can only support a PROVISIONAL candidate (reduced reliability); it can never CONFIRM an indicator by itself.",
+    "Relationship 'ambiguous_related' concepts are NOT mapped to any indicator. They are reported so the therapist can ask a clarifying question.",
+    "primary=true: a lead for this indicator (however it was worded: direct word or condition cue) is treated as the patient's stated primary concern and is ordered first among hypotheses when hypothesis.primary_concern_priority is on. Priority changes ORDER only, never a score."
+  ],
+  "concepts": {
+    "fertility_condition": {
+      "relationship": "direct_condition",
+      "indicators": ["Sterility"],
+      "primary": true,
+      "cues": [],
+      "source": "KB SYM-117 Sterility (Sacral, Deficient, Strong); COMPREHENSIVE CHAKRA GUIDE / Chakra_Mapping.xlsx list infertility under Sacral physical impact",
+      "note": "Direct wording (infertility, cannot conceive ...) lives in indicator_vocabulary.json under 'sterility'. This entry only marks the indicator as a primary-concern term."
+    },
+    "fertility_treatment": {
+      "relationship": "treatment_context",
+      "indicators": ["Sterility"],
+      "primary": true,
+      "weight": 0.45,
+      "cues": ["ivf", "in vitro", "in vitro fertilization", "in vitro fertilisation", "fertility treatment",
+               "fertility treatments", "fertility clinic", "fertility specialist", "iui", "embryo transfer"],
+      "requires_clarification": true,
+      "clarification_hint": "Ask what the fertility difficulty is and how it is affecting the patient, in the patient's own words.",
+      "source": "Treatment for infertility, therefore related to KB Sterility. Related, not identical: needs therapist approval.",
+      "review_status": "draft_requires_therapist_approval"
+    },
+    "reproductive_history_ambiguous": {
+      "relationship": "ambiguous_related",
+      "indicators": [],
+      "cues": ["trying to conceive", "trying for a baby", "trying for a child", "pregnant", "pregnancy", "miscarriage",
+               "miscarried", "failed cycle", "stillbirth", "abortion"],
+      "requires_clarification": true,
+      "clarification_hint": "Reproductive history is not interchangeable with infertility or sterility. Clarify what the patient is experiencing before any link is proposed.",
+      "source": "No KB indicator exists for pregnancy, miscarriage or trying to conceive. Not mapped.",
+      "review_status": "needs_therapist_decision"
+    }
+  }
+}

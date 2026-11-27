@@ -1,0 +1,73 @@
+{
+  "_status": "draft_requires_domain_review",
+  "_purpose": "Patient Context Analyzer -> Risk-factor analysis -> Initial hypotheses. Each factor is detected ONLY in what the patient or therapist wrote (concerns, sleep pattern, form notes, therapist context). A factor names candidate KB INDICATORS to explore, never a chakra: every chakra link comes from the validated KB association of that indicator. Age, gender and city are never used (KB assessment_engine_design_v3: demographics carry direct_chakra_weight 0.0, gender is not a scoring signal, age must not be used to assume a chakra).",
+  "_hypothesis_is_not_a_finding": "Hypotheses guide which questions and clarifications come first. They never enter the evidence score, never set an imbalance, and are never shown as findings.",
+  "baseline_prior": 0.10,
+  "prior_cap": 0.60,
+  "factors": {
+    "sleep_disturbance": {
+      "detect": ["insomnia", "can'?t sleep", "cannot sleep", "trouble sleeping", "sleep (?:is |has been )?(?:poor|disturb|irregular|broken)", "poor sleep", "stays? up late", "wakes? (?:up )?(?:at night|often)"],
+      "sleep_field_values": ["poor", "irregular", "disturbed", "fair"],
+      "indicators": ["Insomnia", "Fatigue", "Anxiety", "Overthinking"], "weight": 0.25,
+      "reason": "sleep difficulty reported"
+    },
+    "anger_irritability": {
+      "detect": ["anger", "angry", "irritab", "irritat", "temper", "rage", "outburst", "yell", "frustrat"],
+      "indicators": ["Anger"], "weight": 0.30, "reason": "anger / irritability reported"
+    },
+    "study_or_work_pressure": {
+      "detect": ["exam", "stud(?:y|ies|ying)", "deadline", "workload", "work pressure", "work stress", "overwork", "burn ?out"],
+      "indicators": ["Anxiety", "Overworking", "Attention Deficit / Lack of Focus", "Fatigue"], "weight": 0.20,
+      "reason": "study / work pressure reported"
+    },
+    "poor_concentration": {
+      "detect": ["concentrat", "focus", "distract", "procrastinat", "forget"],
+      "indicators": ["Attention Deficit / Lack of Focus"], "weight": 0.25, "reason": "difficulty concentrating reported"
+    },
+    "family_conflict": {
+      "detect": ["argu", "conflict", "quarrel", "fight(?:s|ing)? with", "family tension", "repeated(?:ly)? remind", "nagging"],
+      "indicators": ["Anger", "Feeling Unheard / Not Understood", "Suppressed Expression"], "weight": 0.20,
+      "reason": "conflict with family reported"
+    },
+    "social_withdrawal": {
+      "detect": ["withdraw", "isolat", "lonel", "avoid(?:s|ing)? (?:people|talking|everyone)", "stops? talking", "go(?:es)? to (?:his|her|my) room", "left alone", "quiet(?:er)?"],
+      "indicators": ["Loneliness / Social Isolation", "Feeling Isolated", "Emotional Withdrawal"], "weight": 0.25,
+      "reason": "withdrawal / isolation reported"
+    },
+    "low_mood": {
+      "detect": ["sad", "low mood", "depress", "pessimis", "hopeless", "negative", "cry", "tearful", "down lately"],
+      "indicators": ["Dejected / Pessimistic", "Dissatisfaction / Unfulfilled Potential", "Apathy"], "weight": 0.25,
+      "reason": "low mood reported"
+    },
+    "habit_or_addiction": {
+      "detect": ["addict", "gaming", "online games", "gambl", "smok", "alcohol", "substance", "craving", "recovery", "screen time"],
+      "indicators": ["Addiction"], "weight": 0.30, "reason": "habit / addiction concern reported"
+    },
+    "worry_and_fear": {
+      "detect": ["worr", "fear", "nervous", "panic", "afraid", "scared", "anxi", "overwhelm"],
+      "indicators": ["Anxiety", "Fear", "Overthinking"], "weight": 0.25, "reason": "worry / fear reported"
+    },
+    "financial_or_job_insecurity": {
+      "detect": ["financ", "money", "debt", "job loss", "lost (?:my )?job", "income", "unemploy", "insecur"],
+      "indicators": ["Fear", "Anxiety"], "weight": 0.20, "reason": "financial / job insecurity reported"
+    },
+    "digestive_issue": {
+      "detect": ["constipat", "digest", "stomach", "acidity", "bloat", "gas "],
+      "indicators": ["Constipation", "Indigestion"], "weight": 0.20, "reason": "digestive complaint reported"
+    },
+    "communication_difficulty": {
+      "detect": ["can'?t express", "cannot express", "hard to (?:say|speak|talk)", "afraid to speak", "keeps? (?:things|feelings) (?:to (?:him|her|my)self|inside)", "doesn'?t (?:talk|share)"],
+      "indicators": ["Issues Expressing Emotions", "Suppressed Expression", "Silence / Not Speaking Up"], "weight": 0.25,
+      "reason": "difficulty expressing / speaking up reported"
+    }
+  },
+  "update": {
+    "_note": "How working hypotheses change as answers arrive. Not clinical values.",
+    "unresolved_weight": 0.5,
+    "provisional_weight": 0.6,
+    "negation_factor": 0.35,
+    "negation_floor": 0.5,
+    "ceiling": 0.95,
+    "bands": {"low_below": 0.25, "medium_below": 0.55}
+  }
+}

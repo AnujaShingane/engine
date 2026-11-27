@@ -1,0 +1,3792 @@
+{
+ "_schema_version": "1.0",
+ "_note": "Chakra -> raga table supplied by the therapist (Musical Treat, Shreyas Joshi; 'Raaga Connection.xlsx'). Each raga is linked to the chakra of its Vadi swar and of its Sanvaadi swar. Performance times come from 'Raga List.xlsx' and are attached only where both sheets agree. The table does not say whether a raga suits a Deficient or an Excess chakra: direction is left to the therapist. Decision support only; a therapist approves every raga.",
+ "source_files": [
+  "Raaga_Connection.xlsx",
+  "Raga_List.xlsx"
+ ],
+ "chakras": [
+  {
+   "name": "Root Chakra",
+   "swar": "Saa",
+   "scale_ind": "P1",
+   "scale_west": "C",
+   "primary_swar": "Sa"
+  },
+  {
+   "name": "Sacral Chakra",
+   "swar": "Komal / Shuddha Re",
+   "scale_ind": "P2",
+   "scale_west": "D",
+   "primary_swar": "Re"
+  },
+  {
+   "name": "Solar Plexus Chakra",
+   "swar": "Komal / Shuddha Ga",
+   "scale_ind": "P3",
+   "scale_west": "E",
+   "primary_swar": "Ga"
+  },
+  {
+   "name": "Heart Chakra",
+   "swar": "Shuddh / Teerva Ma",
+   "scale_ind": "P4",
+   "scale_west": "F",
+   "primary_swar": "Ma"
+  },
+  {
+   "name": "Throat Chakra",
+   "swar": "Pa",
+   "scale_ind": "P5",
+   "scale_west": "G",
+   "primary_swar": "Pa"
+  },
+  {
+   "name": "Third Eye Chakra",
+   "swar": "Komal / Shuddha Dha",
+   "scale_ind": "P6",
+   "scale_west": "A",
+   "primary_swar": "Dha"
+  },
+  {
+   "name": "Crown Chakra",
+   "swar": "Komal / Shuddha NI",
+   "scale_ind": "P7",
+   "scale_west": "B",
+   "primary_swar": "Ni"
+  }
+ ],
+ "ranking": {
+  "role_weight": {
+   "vadi": 1.0,
+   "sanvadi": 0.6,
+   "unspecified": 0.8
+  },
+  "multi_chakra_bonus": 0.25,
+  "per_chakra_limit": 5,
+  "total_limit": 12,
+  "_note": "Ranking heuristics for ordering only (not clinical). Tunable by the therapist."
+ },
+ "ragas": [
+  {
+   "id": "RC-001",
+   "name": "Adana",
+   "source_row": 12,
+   "norm_name": "adana",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Third prahara in night"
+   ],
+   "traditional_performance_time": "Third prahara in night",
+   "raga_list_names": [
+    "Adana"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-002",
+   "name": "Abhogi",
+   "source_row": 13,
+   "norm_name": "abhogi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Aabhogi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-003",
+   "name": "Abhogi Kanada",
+   "source_row": 14,
+   "norm_name": "abhogikanada",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-004",
+   "name": "Allaiyya Bilawal",
+   "source_row": 15,
+   "norm_name": "alaiyabilaval",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Allaiya bilawal"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-005",
+   "name": "Ahirbhairav",
+   "source_row": 16,
+   "norm_name": "ahirbhairav",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-006",
+   "name": "Aanandbhairavi",
+   "source_row": 17,
+   "norm_name": "anandbhairavi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-007",
+   "name": "Aarabhi",
+   "source_row": 18,
+   "norm_name": "arabhi",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-008",
+   "name": "Aasawari",
+   "source_row": 19,
+   "norm_name": "asavari",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "raga_list"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "vadi",
+     "role_source": "raga_list"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in day"
+   ],
+   "traditional_performance_time": "Second Prahara in day",
+   "raga_list_names": [
+    "Asawari"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-009",
+   "name": "Kalavati",
+   "source_row": 20,
+   "norm_name": "kalavati",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-010",
+   "name": "Kalingada",
+   "source_row": 21,
+   "norm_name": "kalingada",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Last prahara in night"
+   ],
+   "traditional_performance_time": "Last prahara in night",
+   "raga_list_names": [
+    "Kalingada"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-011",
+   "name": "Yaman Kalyan",
+   "source_row": 22,
+   "norm_name": "yamankalyan",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Yaman"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-012",
+   "name": "Kafi",
+   "source_row": 23,
+   "norm_name": "kafi",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-013",
+   "name": "Kamod",
+   "source_row": 24,
+   "norm_name": "kamod",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Kamod"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-014",
+   "name": "Kirwani",
+   "source_row": 25,
+   "norm_name": "kirvani",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-015",
+   "name": "Kedar",
+   "source_row": 26,
+   "norm_name": "kedar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Kedar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-016",
+   "name": "Kaushikdhwani",
+   "source_row": 27,
+   "norm_name": "kausikdhvani",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-017",
+   "name": "Khamaj",
+   "source_row": 28,
+   "norm_name": "kamaj",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Khamaj"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-018",
+   "name": "Khambavati",
+   "source_row": 29,
+   "norm_name": "kambavati",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-019",
+   "name": "Garuddhwani",
+   "source_row": 30,
+   "norm_name": "garudhvani",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-020",
+   "name": "Gaara",
+   "source_row": 31,
+   "norm_name": "gara",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-021",
+   "name": "Gavati",
+   "source_row": 32,
+   "norm_name": "gavati",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-022",
+   "name": "Gujari Todi",
+   "source_row": 33,
+   "norm_name": "gujaritodi",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Gujari todi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-023",
+   "name": "Gunkali",
+   "source_row": 34,
+   "norm_name": "gunkali",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-024",
+   "name": "Gorakhkalyan",
+   "source_row": 35,
+   "norm_name": "gorakalyan",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Gorakh Kalyan"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-025",
+   "name": "Gaud Sarang",
+   "source_row": 36,
+   "norm_name": "gaudsarang",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Gaud Sarang"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-026",
+   "name": "GaudMalhar",
+   "source_row": 37,
+   "norm_name": "gaudmalhar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Rainy season"
+   ],
+   "traditional_performance_time": "Rainy season",
+   "raga_list_names": [
+    "Gaud Malhar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-027",
+   "name": "Charukeshi",
+   "source_row": 38,
+   "norm_name": "charukesi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-028",
+   "name": "Chandrakauns",
+   "source_row": 39,
+   "norm_name": "chandrakauns",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Chandrakauns"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-029",
+   "name": "Chhayanat",
+   "source_row": 40,
+   "norm_name": "chayanat",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Chayanat"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-030",
+   "name": "Jansamohini",
+   "source_row": 41,
+   "norm_name": "jansamohini",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-031",
+   "name": "Jayjaywanti",
+   "source_row": 42,
+   "norm_name": "jayjayvanti",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Jayjaywanti"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-032",
+   "name": "Jayant Malhar",
+   "source_row": 43,
+   "norm_name": "jayantmalhar",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-033",
+   "name": "Jog",
+   "source_row": 44,
+   "norm_name": "jog",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-034",
+   "name": "Jogkauns",
+   "source_row": 45,
+   "norm_name": "jogkauns",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-035",
+   "name": "Jogiya",
+   "source_row": 46,
+   "norm_name": "jogiya",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Jogiya"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-036",
+   "name": "Jaunpuri",
+   "source_row": 47,
+   "norm_name": "jaunpuri",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Jaunpuri"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-037",
+   "name": "Jangala",
+   "source_row": 48,
+   "norm_name": "jangala",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-038",
+   "name": "Jhinjhoti",
+   "source_row": 49,
+   "norm_name": "jhinjhoti",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Jhinjhoti"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-039",
+   "name": "Tilak Kamod",
+   "source_row": 50,
+   "norm_name": "tilakamod",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-040",
+   "name": "Tilaksham",
+   "source_row": 51,
+   "norm_name": "tilaksam",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-041",
+   "name": "Tilang",
+   "source_row": 53,
+   "norm_name": "tilang",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Tilang"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-042",
+   "name": "Todi",
+   "source_row": 54,
+   "norm_name": "todi",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara of the day"
+   ],
+   "traditional_performance_time": "Second Prahara of the day",
+   "raga_list_names": [
+    "Todi"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-043",
+   "name": "Darbari Kanada",
+   "source_row": 55,
+   "norm_name": "darbarikanada",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Darbari Kanada"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-044",
+   "name": "Doorga",
+   "source_row": 56,
+   "norm_name": "durga",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-045",
+   "name": "Des",
+   "source_row": 57,
+   "norm_name": "des",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Des"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-046",
+   "name": "Deskar",
+   "source_row": 58,
+   "norm_name": "deskar",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in day"
+   ],
+   "traditional_performance_time": "First prahara in day",
+   "raga_list_names": [
+    "Deshkar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-047",
+   "name": "Desi",
+   "source_row": 59,
+   "norm_name": "desi",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Des"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-048",
+   "name": "Dhaani",
+   "source_row": 60,
+   "norm_name": "dhani",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Any time of the day"
+   ],
+   "traditional_performance_time": "Any time of the day",
+   "raga_list_names": [
+    "Dhani"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-049",
+   "name": "Nat Bilawal",
+   "source_row": 61,
+   "norm_name": "natbilaval",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-050",
+   "name": "Natbihag",
+   "source_row": 62,
+   "norm_name": "natbihag",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-051",
+   "name": "Nat Bhairav",
+   "source_row": 63,
+   "norm_name": "natbhairav",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-052",
+   "name": "Narayani",
+   "source_row": 64,
+   "norm_name": "narayani",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Narayani"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-053",
+   "name": "Nayaki Kanada",
+   "source_row": 65,
+   "norm_name": "nayakikanada",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-054",
+   "name": "Nand",
+   "source_row": 66,
+   "norm_name": "nand",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-055",
+   "name": "Patdeep",
+   "source_row": 67,
+   "norm_name": "patdip",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-056",
+   "name": "Patbihag",
+   "source_row": 68,
+   "norm_name": "patbihag",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Padbihag"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-057",
+   "name": "Paraj",
+   "source_row": 69,
+   "norm_name": "paraj",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-058",
+   "name": "Pahadi",
+   "source_row": 70,
+   "norm_name": "pahadi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Any time of the day"
+   ],
+   "traditional_performance_time": "Any time of the day",
+   "raga_list_names": [
+    "Pahadi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-059",
+   "name": "Piloo",
+   "source_row": 71,
+   "norm_name": "pilu",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Third prahara in day"
+   ],
+   "traditional_performance_time": "Third prahara in day",
+   "raga_list_names": [
+    "Pilu"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-060",
+   "name": "Pooriya",
+   "source_row": 72,
+   "norm_name": "puriya",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Pre-evening"
+   ],
+   "traditional_performance_time": "Pre-evening",
+   "raga_list_names": [
+    "Puriya"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-061",
+   "name": "Pooriya Kalyan",
+   "source_row": 73,
+   "norm_name": "puriyakalyan",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-062",
+   "name": "Pooriyadhanashree",
+   "source_row": 74,
+   "norm_name": "puriyadhanasri",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-063",
+   "name": "Poorvee",
+   "source_row": 75,
+   "norm_name": "purvi",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Last prahara in day",
+    "Evening"
+   ],
+   "traditional_performance_time": "Last prahara in day / Evening",
+   "raga_list_names": [
+    "Purvi",
+    "Purvi"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-064",
+   "name": "Barwa",
+   "source_row": 76,
+   "norm_name": "barva",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "barawa"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-065",
+   "name": "Bahar",
+   "source_row": 77,
+   "norm_name": "bahar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Bahar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-066",
+   "name": "Bageshri",
+   "source_row": 78,
+   "norm_name": "bagesri",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Bagehshri"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-067",
+   "name": "Bibhas",
+   "source_row": 79,
+   "norm_name": "bibhas",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Bibhas"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-068",
+   "name": "Bihag",
+   "source_row": 80,
+   "norm_name": "bihag",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second Prahara in night"
+   ],
+   "traditional_performance_time": "Second Prahara in night",
+   "raga_list_names": [
+    "Bihag"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-069",
+   "name": "Bihagada",
+   "source_row": 81,
+   "norm_name": "bihagada",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-070",
+   "name": "Bairagibhairav",
+   "source_row": 82,
+   "norm_name": "bairagibhairav",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-071",
+   "name": "Bhatiyaar",
+   "source_row": 83,
+   "norm_name": "bhatiyar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Last prahara in night"
+   ],
+   "traditional_performance_time": "Last prahara in night",
+   "raga_list_names": [
+    "Bhatiyar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-072",
+   "name": "Bheem",
+   "source_row": 84,
+   "norm_name": "bhim",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-073",
+   "name": "Bhimpalasi",
+   "source_row": 85,
+   "norm_name": "bhimpalasi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Third prahara in day"
+   ],
+   "traditional_performance_time": "Third prahara in day",
+   "raga_list_names": [
+    "Bhimapalasi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-074",
+   "name": "Bhoop",
+   "source_row": 86,
+   "norm_name": "bhup",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-075",
+   "name": "Bhoopal Todi",
+   "source_row": 87,
+   "norm_name": "bhupaltodi",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Bhupal todi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-076",
+   "name": "Bhairav",
+   "source_row": 88,
+   "norm_name": "bhairav",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Bhairav"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-077",
+   "name": "Bhairavi",
+   "source_row": 89,
+   "norm_name": "bhairavi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Bhairavi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-078",
+   "name": "Madhmadsarang",
+   "source_row": 90,
+   "norm_name": "madhmadsarang",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Madhmad sarang"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-079",
+   "name": "Madhukauns",
+   "source_row": 91,
+   "norm_name": "madhukauns",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-080",
+   "name": "Madhuwanti",
+   "source_row": 92,
+   "norm_name": "madhuvanti",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-081",
+   "name": "Maarva",
+   "source_row": 93,
+   "norm_name": "marva",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Last prahara in day"
+   ],
+   "traditional_performance_time": "Last prahara in day",
+   "raga_list_names": [
+    "Marava"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-082",
+   "name": "Marubihag",
+   "source_row": 94,
+   "norm_name": "marubihag",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Crown Chakra",
+     "chakra_index": 6,
+     "swar": "Ni",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Last prahara in day"
+   ],
+   "traditional_performance_time": "Last prahara in day",
+   "raga_list_names": [
+    "Marubihag"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-083",
+   "name": "Malkauns",
+   "source_row": 95,
+   "norm_name": "malkauns",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Third prahara in night"
+   ],
+   "traditional_performance_time": "Third prahara in night",
+   "raga_list_names": [
+    "Malkauns"
+   ],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-084",
+   "name": "Malgunji",
+   "source_row": 96,
+   "norm_name": "malgunji",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Night"
+   ],
+   "traditional_performance_time": "Night",
+   "raga_list_names": [
+    "Malgunji"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-085",
+   "name": "Miyanmalhar",
+   "source_row": 97,
+   "norm_name": "miyanmalhar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "#",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [
+    "source_marker_#_undefined: '#' is not explained in the table; treated as a linked chakra with unspecified role"
+   ],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-086",
+   "name": "Mooltanee",
+   "source_row": 98,
+   "norm_name": "multani",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Fourth prahra in day"
+   ],
+   "traditional_performance_time": "Fourth prahra in day",
+   "raga_list_names": [
+    "Multani"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-087",
+   "name": "Meghmalhar",
+   "source_row": 99,
+   "norm_name": "meghmalhar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [
+    "incomplete_in_source: only one chakra is given for this raga"
+   ],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-088",
+   "name": "Megh",
+   "source_row": 100,
+   "norm_name": "megh",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [
+    "incomplete_in_source: only one chakra is given for this raga"
+   ],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-089",
+   "name": "Maand",
+   "source_row": 101,
+   "norm_name": "mand",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Any time of the day"
+   ],
+   "traditional_performance_time": "Any time of the day",
+   "raga_list_names": [
+    "Mand"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-090",
+   "name": "Yamani Bilawal",
+   "source_row": 102,
+   "norm_name": "yamanibilaval",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "unspecified",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-091",
+   "name": "Rageshree",
+   "source_row": 103,
+   "norm_name": "ragesri",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-092",
+   "name": "Ramkali",
+   "source_row": 104,
+   "norm_name": "ramkali",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Early morning"
+   ],
+   "traditional_performance_time": "Early morning",
+   "raga_list_names": [
+    "Ramkali"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-093",
+   "name": "Lalat",
+   "source_row": 105,
+   "norm_name": "lalat",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-094",
+   "name": "Lajwanti",
+   "source_row": 106,
+   "norm_name": "lajvanti",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-095",
+   "name": "Basant",
+   "source_row": 107,
+   "norm_name": "basant",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-096",
+   "name": "Vasant Bahar",
+   "source_row": 108,
+   "norm_name": "vasantbahar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-097",
+   "name": "Vasant Mukhari",
+   "source_row": 109,
+   "norm_name": "vasantmukari",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-098",
+   "name": "Vilaskhani Todi",
+   "source_row": 110,
+   "norm_name": "vilaskanitodi",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Bilawaskhani Todi"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-099",
+   "name": "Vrindavani Sarang",
+   "source_row": 111,
+   "norm_name": "vrindavanisarang",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Afternoon"
+   ],
+   "traditional_performance_time": "Afternoon",
+   "raga_list_names": [
+    "Brindavani Sarang"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-100",
+   "name": "Shivranjani",
+   "source_row": 112,
+   "norm_name": "sivranjani",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "sanvadi",
+     "role_source": "raga_list"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "raga_list"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Shivranjani"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-101",
+   "name": "Shukla Bilawal",
+   "source_row": 113,
+   "norm_name": "suklabilaval",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-102",
+   "name": "Shuddh Kalyan",
+   "source_row": 114,
+   "norm_name": "sudhkalyan",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Shuddh kalyan"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-103",
+   "name": "Shuddh Sarang",
+   "source_row": 115,
+   "norm_name": "sudhsarang",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Second prahara in day"
+   ],
+   "traditional_performance_time": "Second prahara in day",
+   "raga_list_names": [
+    "Shuddh sarang"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-104",
+   "name": "Shankara",
+   "source_row": 116,
+   "norm_name": "sankara",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": true,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-105",
+   "name": "Saraswati",
+   "source_row": 117,
+   "norm_name": "sarasvati",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Midnight"
+   ],
+   "traditional_performance_time": "Midnight",
+   "raga_list_names": [
+    "Sarswati"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-106",
+   "name": "Sarang",
+   "source_row": 118,
+   "norm_name": "sarang",
+   "links": [
+    {
+     "chakra": "Sacral Chakra",
+     "chakra_index": 1,
+     "swar": "Re",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-107",
+   "name": "Saalgavrali",
+   "source_row": 119,
+   "norm_name": "salgavrali",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-108",
+   "name": "Soormalhar",
+   "source_row": 120,
+   "norm_name": "surmalhar",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "Rainy season"
+   ],
+   "traditional_performance_time": "Rainy season",
+   "raga_list_names": [
+    "Surmalhar"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-109",
+   "name": "Sohani",
+   "source_row": 121,
+   "norm_name": "sohani",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-110",
+   "name": "Sindhubhairavi",
+   "source_row": 122,
+   "norm_name": "sindhubhairavi",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-111",
+   "name": "Sidhura",
+   "source_row": 123,
+   "norm_name": "sidhura",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-112",
+   "name": "Hameer",
+   "source_row": 124,
+   "norm_name": "hamir",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Hamir"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-113",
+   "name": "Hanskinkini",
+   "source_row": 125,
+   "norm_name": "hanskinkini",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-114",
+   "name": "Hansdhwani",
+   "source_row": 126,
+   "norm_name": "hansdhvani",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Throat Chakra",
+     "chakra_index": 4,
+     "swar": "Pa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in night"
+   ],
+   "traditional_performance_time": "First prahara in night",
+   "raga_list_names": [
+    "Hansdwani"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-115",
+   "name": "Hindol",
+   "source_row": 127,
+   "norm_name": "hindol",
+   "links": [
+    {
+     "chakra": "Solar Plexus Chakra",
+     "chakra_index": 2,
+     "swar": "Ga",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Third Eye Chakra",
+     "chakra_index": 5,
+     "swar": "Dha",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [
+    "First prahara in day"
+   ],
+   "traditional_performance_time": "First prahara in day",
+   "raga_list_names": [
+    "Hindol"
+   ],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  },
+  {
+   "id": "RC-116",
+   "name": "Bairagi",
+   "source_row": 128,
+   "norm_name": "bairagi",
+   "links": [
+    {
+     "chakra": "Root Chakra",
+     "chakra_index": 0,
+     "swar": "Sa",
+     "marker": "*",
+     "role": "sanvadi",
+     "role_source": "connection_table"
+    },
+    {
+     "chakra": "Heart Chakra",
+     "chakra_index": 3,
+     "swar": "Ma",
+     "marker": "",
+     "role": "vadi",
+     "role_source": "connection_table"
+    }
+   ],
+   "traditional_performance_times": [],
+   "traditional_performance_time": null,
+   "raga_list_names": [],
+   "safety_review_flag": false,
+   "data_flags": [],
+   "review_status": "therapist_provided_mapping"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+  "_status": "draft_requires_domain_review",
+  "_purpose": "Settings for the AI reasoning lane (app/engine/llm_reasoning.py). The lane lets the LOCAL model propose chakras from its own chakra knowledge plus the KB prose documents, even when the structured KB table (symptom/emotion/behaviour_to_chakra.json) has no indicator for the patient's words. Everything it proposes is grounded in the patient's own sentences and labelled source = 'ai'. The KB lane (deterministic scoring) is never changed by it: the AI lane only ADDS chakras, never removes or re-scores a KB result. Numbers are engineering starting points, not clinical truth.",
+  "enabled": true,
+
+  "run_at": {
+    "_note": "start = the demographic form (extends the existing analysis call: non-KB chakra hypotheses are kept as 'ai leads' and get follow-up questions). quadrant_decision = a re-read of the transcript each time an area pass closes (new AI chakras get follow-up questions in the next pass). end = the final reasoning pass over the whole transcript at End Session (this is the one that produces the AI chakras on the report).",
+    "start": true,
+    "quadrant_decision": true,
+    "end": true
+  },
+  "max_mid_session_runs": 3,
+
+  "temperature": 0.0,
+  "timeout_seconds": 45,
+  "transcript_max_chars": 6000,
+  "kb_text_max_chars": 3500,
+
+  "grounding": {
+    "_note": "A proposed chakra needs min_signs_for_imbalance DIFFERENT patient sentences (quoted verbatim by the model and found in the transcript) to be reported as an AI-detected imbalance; one sentence = a minor sign; none = dropped. A quote inside a denial ('I don't feel anxious') never counts. A Yes to an AI follow-up question counts as one sign.",
+    "min_signs_for_imbalance": 2,
+    "max_signs_per_chakra": 6,
+    "quote_match_min_overlap": 0.8,
+    "min_confidence": 0.3
+  },
+
+  "follow_up": {
+    "_note": "AI-suspected chakras (from the form or a mid-session re-read) are checked with up to confirm_questions_per_chakra follow-up questions about the model's own signs ('Do your hands and feet often feel cold?'). Their answers go through the normal pipeline too, so a KB indicator in the reply is still recorded by the KB lane.",
+    "confirm_questions_per_chakra": 2
+  },
+
+  "result": {
+    "_note": "additive_only: the AI lane never changes a KB result. prescription_policy: report_only = AI-only chakras are listed on the report and in the prescription findings with source 'ai', but raag / activity candidates come from KB-confirmed chakras only; include = AI-only chakras also get raag / activity candidates. rank_after_kb: AI-only chakras are ranked after every KB-confirmed chakra.",
+    "additive_only": true,
+    "prescription_policy": "report_only",
+    "rank_after_kb": true,
+    "severity_default": "Mild",
+    "status_code": "IMBALANCED_AI",
+    "status_label": "Imbalanced — AI reasoning (not in KB table)"
+  },
+
+  "findings_log": {
+    "_note": "Every AI-only finding is appended here (JSON lines, no names) so the KB owner can see which non-KB signs keep coming up and decide whether to add them to the structured KB. Relative to the engine folder. Set to null to disable.",
+    "path": "./logs/ai_findings.jsonl"
+  },
+
+  "kb_text_docs": {
+    "_note": "KB prose documents the lane reads (relative to KB_PATH). The structured scoring table does not use them; the AI lane cites them as 'KB text support' for a proposed chakra.",
+    "dirs": ["rag/chakra_reasoning", "rag/symptom_detection"]
+  },
+
+  "sign_synonyms": {
+    "_note": "Everyday words in the patient's signs that match a KB text phrase (used only to find KB text support for an AI sign; no chakra link). Draft, domain review required.",
+    "tired": ["fatigue"],
+    "tiredness": ["fatigue"],
+    "exhausted": ["fatigue", "exhaustion"],
+    "dizzy": ["dizziness"],
+    "light-headed": ["dizziness"],
+    "lightheaded": ["dizziness"],
+    "cold hands": ["cold extremities"],
+    "cold feet": ["cold extremities"],
+    "cold hands and feet": ["cold extremities"],
+    "skipping meals": ["eating", "food"],
+    "skip meals": ["eating", "food"],
+    "irregular meals": ["eating", "food"],
+    "irregular eating": ["eating", "food"],
+    "low energy": ["energy", "vitality", "lethargy"],
+    "weak": ["weakness"],
+    "weakness": ["weakness"],
+    "can't sleep": ["insomnia", "sleep"],
+    "cannot sleep": ["insomnia", "sleep"],
+    "overthinking": ["obsessive thoughts", "overthinking"],
+    "lonely": ["loneliness"],
+    "nervous": ["anxiety"],
+    "worried": ["anxiety"],
+    "sad": ["depression", "sadness"],
+    "low blood pressure": ["blood pressure"],
+    "palpitations": ["heart palpitations"]
+  },
+
+  "diagnosis_labels_never_in_questions": {
+    "_note": "KB terms that sound like a diagnosis. They are never used as the TOPIC of the opening question unless the patient typed the word themselves ('skip meals' is not 'anorexia').",
+    "terms": ["anorexia", "alcoholism", "addiction", "depression", "cancer", "impotence", "sterility", "frigidity",
+              "venereal disease", "obesity", "paralysis", "coma", "stroke", "dissociation", "incurable diseases",
+              "tumors", "lupus", "hepatitis", "emphysema", "candida", "herpes", "diabetes"]
+  }
+}

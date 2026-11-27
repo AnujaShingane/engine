@@ -1,0 +1,548 @@
+source,chakra,kind,item,demographic_path_terms,live_exact_terms,status
+Chakra_Mapping.xlsx,Root Chakra,physical,lower-back pain,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,sciatica,Sciatica,Sciatica,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,physical,varicose veins,Varicose veins,Varicose veins,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,physical,constipation,Constipation,Constipation,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,physical,diarrhea,Diarrhea,Diarrhea,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,physical,rectal/anal problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,impotence,Impotence,Impotence,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Root Chakra,physical,water retention,Edema,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Root Chakra,physical,problems with groin,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,hips,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,legs,Legs,Legs,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,physical,knees,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,calves,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,ankles,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,physical,feet,Feet,Feet,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,loneliness,Loneliness / Social Isolation,Loneliness / Social Isolation,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,insecurities,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,feeling ungrounded,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,unconfident,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,abandoned,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,indecisive,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,depressed,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,anxious,Anxiety,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,addictions,Addiction,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,phobias,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,obsessions,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,Stress about money,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,financial security,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,Stress due to over-reliance on external circumstances,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,emotional_blocked,Feeling you are not good enough the way you are,Not Confident / Low Self-Confidence,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Root Chakra,overactive,Greed,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,overactive,power,,,UNREACHABLE
+Chakra_Mapping.xlsx,Root Chakra,overactive,materialism,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,physical,kidney problems,Kidney problems,Kidney problems,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,physical,urinary tract infections,Infection; Urinary infections,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,physical,chronic lower back pain,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,physical,sexual disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,physical,infertility,Sterility,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,physical,gynecological problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,physical,dysfunctional menstrual cycles,Menstrual problems,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,physical,problems with the intestines,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,physical,spleen,Spleen,Spleen,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,physical,gallbladder,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,Lack of creativity,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,addictions,Addiction,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,low self-confidence,"Blood Pressure, Low; Not Confident / Low Self-Confidence",Not Confident / Low Self-Confidence,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,dependency issues,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,low libido,"Blood Pressure, Low",,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,inabiliy to express emotions or desire,Issues Expressing Emotions,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,Constant fear of betrayal,Fear,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,A string of unsuccessful,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,toxic relationships,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,emotional_blocked,guilty,Guilt,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,overactive,Sexual addiction,Addiction,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Sacral Chakra,overactive,manipulation,,,UNREACHABLE
+Chakra_Mapping.xlsx,Sacral Chakra,overactive,Self fulfilment,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,digestive,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,intestinal disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,indigestion,Indigestion,Indigestion,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,food allergies,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,eating disorders,Anorexia,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,Chronic fatigue,Chronic Fatigue; Fatigue,Chronic Fatigue,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,poor metabolism,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,diabetes,Diabetes,Diabetes,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,stomach pain obesity,Abdominal cramps; Obesity; Stomach problems,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,eczema,Eczema,Eczema,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,acne,Skin Problems,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Solar Plexus Chakra,physical,other stress-related skin conditions,Skin,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,lack of memory,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,concentration,Attention Deficit / Lack of Focus,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,frequent fearing of rejection,Fear,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,feeling uncentered,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,sugar addictions,Addiction,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,insomnia,Insomnia,Insomnia,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,eating disorders,Anorexia,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,personal power,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,self-esteem,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,inferiority,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,shame,Shame,Shame,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Solar Plexus Chakra,emotional_blocked,Lack of direction,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,overactive,Perfectionism,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,overactive,power hunger,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,overactive,Too critical,,,UNREACHABLE
+Chakra_Mapping.xlsx,Solar Plexus Chakra,overactive,control issues,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,pneumonia,Pneumonia,Pneumonia,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,physical,asthma,Asthma,Asthma,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,physical,breast problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,respiratory problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,upper-back pain,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,shoulder,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,upper-arm pain,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,premature aging,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,Arm,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,physical,wrist pain,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,grief,Grief,Grief,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,intolerance,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,hatred,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,Trust issues unforgiving,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,hopelessness,Dejected / Pessimistic,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,uncommitted,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,detached,Dissociation,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,jealousy,Jealousy,Jealousy,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,bitterness,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,emotional_blocked,constant fear of being alone,Emotional Withdrawal; Fear; Feeling Isolated; Loneliness / Social Isolation,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,overactive,Jealousy,Jealousy,Jealousy,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Heart Chakra,overactive,codependence,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,overactive,over giving,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,overactive,over apologizing,,,UNREACHABLE
+Chakra_Mapping.xlsx,Heart Chakra,overactive,self sacrificing,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,nasal area,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,irritated sinuses,Anger; Sinuses,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Throat Chakra,physical,sore throat,Throat,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,physical,ear infection,Infection,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Throat Chakra,physical,Nech,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,shoulder problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,jaw pain,Jaw Problems,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,physical,voice loss,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,thyroid problems,Thyroid; Thyroid Problems,Thyroid Problems,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,physical,teeth,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,gum problems,Gum Problems,Gum Problems,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Throat Chakra,physical,ailments of the esophagus,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,physical,tonsils,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,misunderstood,Feeling Misunderstood,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,secretive,Secretive / Withholding Information,Secretive / Withholding Information,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,lack of attention,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,focus,Attention Deficit / Lack of Focus,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,dishonesty,Dishonesty / Lying,Dishonesty / Lying,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,nervousness,Anxiety,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,anxiety,Anxiety,Anxiety,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,fear,Fear,Fear,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,attention deficit disorders,Attention Deficit / Lack of Focus,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,issues expressing,Issues Expressing Emotions,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,emotional_blocked,feeling isolated,Feeling Isolated; Loneliness / Social Isolation,Feeling Isolated,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Throat Chakra,overactive,Loud,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,overactive,interupting,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,overactive,opinionated,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,overactive,Gossiping,,,UNREACHABLE
+Chakra_Mapping.xlsx,Throat Chakra,overactive,Harsh words,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,physical,eye problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,physical,glaucoma,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,physical,ear problems,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,physical,hearing difficulties spinal conditions,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,physical,scalp/hair issues,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,headaches,Headaches,Headaches,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,migraines,Migraines,Migraines,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,nightmares,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,seizures,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,neurological disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,personality disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,neuroses,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,learning difficulties,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,Moodiness,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,stubbornness,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,lack of imaginations,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,emotional_blocked,ilusions,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,overactive,hallucinations,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,overactive,nightmares,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,overactive,seeing spirit,,,UNREACHABLE
+Chakra_Mapping.xlsx,Third Eye Chakra,overactive,obsessiveness,Obsessive Thinking,,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Crown Chakra,physical,light sensitivity,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,physical,headaches,Headaches,Headaches,REACHABLE_CHAKRA_AGREES
+Chakra_Mapping.xlsx,Crown Chakra,physical,dementia,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,physical,autoimmune disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,physical,neurological disorders,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,depression,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,confusion,Confusion,Confusion,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,loss of faith,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,mentally disconnected,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,dementia,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,epilepsy,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,schizophrenia.Loneliness,Loneliness / Social Isolation,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,insignificance,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,aimlessness,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,emotional_blocked,learning difficulties,,,UNREACHABLE
+Chakra_Mapping.xlsx,Crown Chakra,overactive,spritual addiction,Addiction,,REACHABLE_OTHER_CHAKRA
+Chakra_Mapping.xlsx,Crown Chakra,overactive,judgemental,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,Lower-back pain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,sciatica,Sciatica,Sciatica,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,varicose veins,Varicose veins,Varicose veins,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,constipation,Constipation,Constipation,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,diarrhea,Diarrhea,Diarrhea,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,rectal problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,osteoporosis,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,problems with the grain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,hips,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,legs,Legs,Legs,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,knees,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,calves,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,ankles,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,feet,Feet,Feet,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,You may also experience water retention,Edema,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,physical,problems with the root of the teeth,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,You may feel loneliness,Loneliness / Social Isolation,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,insecurities,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,feeling ungrounded,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,unconfident,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,abandoned,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,indecisive,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,depressed,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,anxious,Anxiety,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,You may experience addictions,Addiction,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,phobias,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,obsessive thoughts,Obsessive Thinking,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,Stress arises from over-reliance on external circumstances,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,emotional_blocked,feeling that you are not good enough the way you are,Not Confident / Low Self-Confidence,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,overactive,You experience greed,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,overactive,power,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Root Chakra,overactive,materialism,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,Kidney problems,Kidney problems,Kidney problems,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,urinary tract infections,Infection; Urinary infections,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,chronic lower back pain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,sexual disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,infertility,Sterility,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,gynecological problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,dysfunctional menstrual cycles,Menstrual problems,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,problems with the intestines,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,spleen,Spleen,Spleen,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,physical,gallbladder,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,You may experience a lack of creativity,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,addictions,Addiction,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,low self-confidence,"Blood Pressure, Low; Not Confident / Low Self-Confidence",Not Confident / Low Self-Confidence,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,dependency issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,low libido,"Blood Pressure, Low",,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,inability to express emotions or desire,Issues Expressing Emotions,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,You may constantly fear betrayal,Fear,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,experience unsuccessful,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,toxic relationships,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,emotional_blocked,along with guilt,Guilt; Passivity,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,overactive,You experience sexual addiction,Addiction,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,overactive,manipulation,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Sacral Chakra,overactive,self-fulfillment issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,Digestive,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,intestinal disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,indigestion,Indigestion,Indigestion,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,food allergies,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,eating disorders,Anorexia,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,chronic fatigue,Chronic Fatigue; Fatigue,Chronic Fatigue,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,poor metabolism,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,diabetes,Diabetes,Diabetes,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,stomach pain,Abdominal cramps; Stomach problems,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,obesity,Obesity,Obesity,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,eczema,Eczema,Eczema,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,acne,Skin Problems,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,physical,other stress-related skin conditions,Skin,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,You may experience a lack of memory,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,concentration,Attention Deficit / Lack of Focus,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,frequent fearing of rejection,Fear,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,feeling uncentered,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,sugar addictions,Addiction,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,insomnia,Insomnia,Insomnia,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,eating disorders,Anorexia,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,You may struggle with personal power,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,self-esteem issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,along with feelings of inferiority,Passivity,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,shame,Shame,Shame,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,emotional_blocked,There is a lack of direction in your life,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,overactive,You experience perfectionism,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,overactive,power hunger,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,overactive,being too critical,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Solar Plexus Chakra,overactive,control issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,Pneumonia,Pneumonia,Pneumonia,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,asthma,Asthma,Asthma,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,breast problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,respiratory problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,upper-back pain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,shoulder,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,upper-arm pain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,premature aging,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,You may also experience arm,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,physical,wrist pain,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,You may experience grief,Grief,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,intolerance,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,hatred,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,trust issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,unforgiveness,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,hopelessness,Dejected / Pessimistic,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,feeling uncommitted,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,detached,Dissociation,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,jealousy,Jealousy,Jealousy,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,bitterness,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,emotional_blocked,You may constantly experience fear of being alone,Emotional Withdrawal; Fear; Feeling Isolated; Loneliness / Social Isolation,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,overactive,You experience jealousy,Jealousy,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,overactive,codependence,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,overactive,over giving,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,overactive,over apologizing,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Heart Chakra,overactive,self-sacrificing behavior,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,Nasal area,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,irritated sinuses,Anger; Sinuses,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,sore throat,Throat,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,ear infection,Infection,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,neck,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,shoulder problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,jaw pain,Jaw Problems,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,voice loss,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,You may also experience thyroid problems,Thyroid; Thyroid Problems,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,teeth,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,gum problems,Gum Problems,Gum Problems,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,ailments of the esophagus,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,physical,tonsils,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,You may feel misunderstood,Feeling Misunderstood,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,secretive,Secretive / Withholding Information,Secretive / Withholding Information,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,lack attention,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,focus,Attention Deficit / Lack of Focus,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,dishonestly,Dishonesty / Lying,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,nervousness,Anxiety,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,anxiety,Anxiety,Anxiety,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,You may experience fear,Fear,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,attention deficit disorders,Attention Deficit / Lack of Focus,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,issues expressing yourself,Issues Expressing Emotions,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,emotional_blocked,along with feeling isolated,Feeling Isolated; Loneliness / Social Isolation; Passivity,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,overactive,You experience loud,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,overactive,interrupting,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,overactive,opinionated,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,overactive,gossiping,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Throat Chakra,overactive,harsh words,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,Eye problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,glaucoma,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,ear problems,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,hearing difficulties,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,spinal conditions,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,physical,scalp/hair issues,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,You may experience headaches,Headaches,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,migraines,Migraines,Migraines,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,nightmares,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,seizures,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,neurological disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,personality disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,neuroses,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,You may struggle with learning difficulties,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,moodiness,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,experience stubbornness,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,lack of imagination,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,emotional_blocked,illusions,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,overactive,You experience hallucinations,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,overactive,nightmares,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,overactive,seeing spirit,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Third Eye Chakra,overactive,obsessiveness,Obsessive Thinking,,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,Light sensitivity,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,headaches,Headaches,Headaches,REACHABLE_CHAKRA_AGREES
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,dementia,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,autoimmune disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,neurological disorders,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,conditions affecting the crown chakra that affect the health of our brains,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,therefore our entire mental,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,physical,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,physical,spiritual health,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,You may experience depression,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,confusion,Confusion,Confusion,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,loss of faith,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,mental disconnection,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,dementia,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,epilepsy,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,schizophrenia,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,loneliness,Loneliness / Social Isolation,Loneliness / Social Isolation,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,insignificance,,,UNREACHABLE
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,emotional_blocked,aimlessness along with learning difficulties,Passivity,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,overactive,You experience spiritual addiction,Addiction,,REACHABLE_OTHER_CHAKRA
+COMPREHENSIVE CHAKRA GUIDE.pdf,Crown Chakra,overactive,judgemental behavior,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,physical,Chronic lower back pain,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,physical,Sciatica or leg pain,Sciatica,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,physical,Knee problems,Knee problems,Knee problems,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,physical,Foot disorders,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,physical,Constipation,Constipation,Constipation,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,physical,Hemorrhoids,Hemorrhoids,Hemorrhoids,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,physical,Obesity or extreme underweight,Obesity,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,physical,Chronic fatigue,Chronic Fatigue; Fatigue,Chronic Fatigue,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Root Chakra,physical,Adrenal issues,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,physical,Immune deficiencies,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,physical,Menstrual irregularities,Menstrual problems,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Sacral Chakra,physical,Reproductive issues,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,physical,Sexual dysfunction,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,physical,Low libido,"Blood Pressure, Low",,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Sacral Chakra,physical,Urinary problems,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,physical,Kidney issues,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,physical,Lower abdominal pain,Abdominal cramps; Stomach problems,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Sacral Chakra,physical,Pelvic pain,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Stomach ulcers,Abdominal cramps; Stomach problems; Ulcers,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,"Acid reflux, GERD",Heartburn,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Irritable bowel syndrome,Anger,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Chronic indigestion,Indigestion,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Liver problems,Liver; Liver Problems,Liver Problems,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Gallbladder issues,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Diabetes,Diabetes,Diabetes,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Eating disorders,Anorexia,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,physical,Middle back pain,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,physical,Heart palpitations,Heart Problems (General),,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,physical,High/low blood pressure,"Blood Pressure, High; Blood Pressure, Low",,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Heart Chakra,physical,Circulatory problems,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,physical,Asthma,Asthma,Asthma,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,physical,Shallow breathing,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,physical,Upper back pain,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,physical,Shoulder tension,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,physical,Frequent colds/infections,Colds; Infection,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,physical,Skin issues,Skin,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Throat Chakra,physical,Chronic sore throat,Throat,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,physical,Thyroid disorders,Thyroid,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,physical,"Laryngitis, voice problems",Laryngitis,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,physical,TMJ (jaw tension),Jaw Problems,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,physical,Neck pain and stiffness,Neck Problems,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,physical,Dental problems,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,physical,Gum disease,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,physical,Ear infections,Infection,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Third Eye Chakra,physical,Chronic headaches,Headaches,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Third Eye Chakra,physical,Migraines,Migraines,Migraines,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Third Eye Chakra,physical,Vision problems,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,physical,Sinus issues,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,physical,Sleep disturbances,Insomnia,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Third Eye Chakra,physical,Nightmares,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,physical,Learning difficulties,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,physical,Poor memory,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,physical,Dizziness,Dizziness,Dizziness,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Crown Chakra,physical,Depression,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,physical,Chronic fatigue syndrome,Chronic Fatigue; Fatigue,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Crown Chakra,physical,Neurological disorders,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,physical,Sensitivity to light/sound,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,physical,Brain fog,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,physical,Confusion,Confusion,Confusion,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Crown Chakra,physical,Dissociation,Dissociation,Dissociation,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Crown Chakra,physical,Insomnia,Insomnia,Insomnia,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Generalized anxiety disorder,Anxiety,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Panic attacks,Anxiety,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Phobias,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Constant worry,Anxiety,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Fear of abandonment,Fear,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Insecurity,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_deficiency,Feeling unsafe,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_excess,"Greed, hoarding",,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_excess,Materialism,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_excess,Stubbornness,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_excess,Resistance to change,,,UNREACHABLE
+symptom_detection_guide.txt,Root Chakra,emotional_excess,Controlling behavior,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Emotional numbness,Dissociation,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Depression,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Inability to feel pleasure,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Guilt about enjoyment,Guilt,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Shame,Shame,Shame,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Sexual repression,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_deficiency,Emotional rigidity,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Emotional volatility,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Mood swings,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Drama addiction,Addiction,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Codependency,,,UNREACHABLE
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Sexual addiction,Addiction,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Jealousy,Jealousy,Jealousy,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Sacral Chakra,emotional_excess,Obsession,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Low self-esteem,"Blood Pressure, Low",,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Victim mentality,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Powerlessness,Loss of Control,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Shame,Shame,Shame,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Self-doubt,Not Confident / Low Self-Confidence,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,People-pleasing,People Pleasing,People Pleasing,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_deficiency,Indecisiveness,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,"Anger, rage",Anger,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Controlling behavior,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Perfectionism,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Workaholism,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Dominating others,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Arrogance,,,UNREACHABLE
+symptom_detection_guide.txt,Solar Plexus Chakra,emotional_excess,Aggression,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,"Loneliness, isolation",Loneliness / Social Isolation,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,Inability to love,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,Bitterness,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,Holding grudges,Issues Expressing Emotions; Suppressed Expression,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,Fear of intimacy,Fear,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,"Cold, distant",Colds,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,emotional_deficiency,Jealousy,Jealousy,Jealousy,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Codependency,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Martyrdom,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,People-pleasing,People Pleasing,People Pleasing,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Possessiveness,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Love addiction,Addiction,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Giving too much,,,UNREACHABLE
+symptom_detection_guide.txt,Heart Chakra,emotional_excess,Poor boundaries,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Fear of speaking,Fear; Silence / Not Speaking Up,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Shyness,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Inability to express,Issues Expressing Emotions,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Dishonesty,Dishonesty / Lying,Dishonesty / Lying,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Secrets,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_deficiency,Fear of judgment,Fear,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Talking excessively,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Gossiping,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Interrupting,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Lying,Dishonesty / Lying,Dishonesty / Lying,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Verbal aggression,,,UNREACHABLE
+symptom_detection_guide.txt,Throat Chakra,emotional_excess,Unable to listen,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Confusion,Confusion,Confusion,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Lack of clarity,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Poor judgment,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Disconnected from intuition,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Narrow perspective,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_deficiency,Learning difficulties,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Obsessive thoughts,Obsessive Thinking,,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Paranoia,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Nightmares,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Hallucinations,,,UNREACHABLE
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Living in fantasy,Dissatisfaction / Unfulfilled Potential,,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Third Eye Chakra,emotional_excess,Overthinking,Overthinking,Overthinking,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Meaninglessness,Meaninglessness,Meaninglessness,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Depression,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Apathy,Apathy,Apathy,REACHABLE_OTHER_CHAKRA
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Spiritual emptiness,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Cynicism,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_deficiency,Materialism only,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_excess,Spiritual bypassing,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_excess,Dissociation,Dissociation,Dissociation,REACHABLE_CHAKRA_AGREES
+symptom_detection_guide.txt,Crown Chakra,emotional_excess,Spiritual arrogance,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_excess,Ignoring physical needs,,,UNREACHABLE
+symptom_detection_guide.txt,Crown Chakra,emotional_excess,Escapism,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,Chronic lower back pain and sciatica,Sciatica,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,"Leg weakness, knee problems, foot issues",Knee problems,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,Constipation and elimination disorders,Constipation,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,"Eating disorders (anorexia, undereating)",Anorexia,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,Chronic fatigue and low energy,"Blood Pressure, Low; Chronic Fatigue; Fatigue",,REACHABLE_OTHER_CHAKRA
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,Immune system deficiencies,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_deficiency,Cold extremities and poor circulation,Colds,,REACHABLE_OTHER_CHAKRA
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Constant anxiety and fearfulness,Anxiety,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Paranoia and excessive worry,Anxiety,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,"Feeling ungrounded or ""spacey""",,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Lack of belonging or connection,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Insecurity about basic needs,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Difficulty making decisions,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_deficiency,Victim mentality,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Disorganized living space and life,Dissatisfaction / Unfulfilled Potential,,REACHABLE_OTHER_CHAKRA
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Poor financial management,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Inability to maintain routines,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Restlessness and inability to settle,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Avoiding responsibilities,Avoidance,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Codependency on others for security,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_deficiency,Difficulty completing tasks,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Obesity and excessive weight gain,Obesity,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Sluggishness and lethargy,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Oversleeping and difficulty waking,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Hoarding behaviors,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Overeating and food addiction,Addiction,,REACHABLE_OTHER_CHAKRA
+advanced_chakra_therapy.txt,Root Chakra,physical_excess,Rigid body structure,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Excessive materialism and greed,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Obsession with security and money,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Resistance to any change,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Rigidity in thinking and behavior,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Fear-based decision making,Fear,,REACHABLE_CHAKRA_AGREES
+advanced_chakra_therapy.txt,Root Chakra,emotional_excess,Controlling behaviors,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Hoarding possessions and food,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Workaholic tendencies for money,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Excessive exercise to exhaustion,Chronic Fatigue; Fatigue,,REACHABLE_OTHER_CHAKRA
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Territorial and possessive,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Inflexible daily routines,,,UNREACHABLE
+advanced_chakra_therapy.txt,Root Chakra,behavioral_excess,Dominating others for security,,,UNREACHABLE
