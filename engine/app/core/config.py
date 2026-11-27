@@ -153,6 +153,9 @@ class Settings(BaseSettings):
     gemini_api_key: str | None = None
     gemini_model: str | None = None
 
+    openai_api_key: str | None = None
+    openai_model: str = "gpt-6-luna"
+
     openrouter_api_key: str | None = None
     openrouter_model: str | None = None
     openrouter_fallback_models: str = ""

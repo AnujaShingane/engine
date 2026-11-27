@@ -120,6 +120,17 @@ def _build_one(name: str, cfg: Settings, primary: str) -> LLMProvider:
             request_timeout=cfg.llm_request_timeout_seconds,
             total_timeout=cfg.llm_total_timeout_seconds,
         )
+    if name == "openai":
+        from app.llm.openai_provider import OpenAIProvider
+        return OpenAIProvider(
+            api_key=cfg.openai_api_key,
+            model=cfg.openai_model,
+            request_timeout=cfg.llm_request_timeout_seconds,
+            total_timeout=cfg.llm_total_timeout_seconds,
+            max_retries=cfg.llm_max_retries,
+            backoff_base=cfg.llm_retry_backoff_seconds,
+            backoff_max=cfg.llm_retry_backoff_max_seconds,
+        )
     if name == "openrouter":
         from app.llm.openrouter_provider import OpenRouterProvider
         return OpenRouterProvider(

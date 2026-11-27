@@ -16,6 +16,7 @@ def _provider_ready(name):
         except Exception:
             return False, "local model service is unreachable"
     configured = {
+        "openai": bool(settings.openai_api_key and settings.openai_model),
         "mistral": bool(settings.mistral_api_key and settings.mistral_model),
         "gemini": bool(settings.gemini_api_key and (settings.gemini_model or settings.llm_model)),
         "openrouter": bool(settings.openrouter_api_key and (settings.openrouter_model or settings.llm_model)),
